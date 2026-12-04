@@ -1,0 +1,861 @@
+[
+  {
+    "id": "67",
+    "visibleFacadeWidthM": 5.6,
+    "windows": [
+      {
+        "wM": 1.1,
+        "hM": 2.6,
+        "bottomM": 1.3
+      },
+      {
+        "wM": 1.1,
+        "hM": 2.6,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [],
+    "sillLine": true,
+    "buildingKind": "anders",
+    "confidence": "medium",
+    "needsCheck": true,
+    "notes": "Kantoor Unizo, huisnummer 67 zichtbaar op gevel. Linkerdeel (ca. 1 m) valt buiten beeld; geen deur te zien, mogelijk links buiten beeld. Breedte = GRB. Schaal van dit panorama (ly1c) te klein: maaiveld ligt op y485 i.p.v. 415 en buurgevel 65 is 285 px breed voor 5,5 m; gerekend met ca. 52 px/m i.p.v. 37,9.",
+    "layout": "raam raam"
+  },
+  {
+    "id": "65",
+    "visibleFacadeWidthM": 5.5,
+    "windows": [
+      {
+        "wM": 0.9,
+        "hM": 2.1,
+        "bottomM": 1.6
+      },
+      {
+        "wM": 0.9,
+        "hM": 2.1,
+        "bottomM": 1.6
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.15,
+        "hM": 3.8
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Grijze stenen gevel, verhoogd gelijkvloers met kelderraampje (niet meegeteld). Deur in portiek met trap; deurmaat = buitenomlijsting tot stoep (deur zelf ca. 0,85 x 2,4 m). Schaal gecorrigeerd zoals bij 67 (ca. 52 px/m op 67.jpg, 105 px/m op 65.jpg).",
+    "layout": "raam raam deur"
+  },
+  {
+    "id": "63",
+    "visibleFacadeWidthM": 5.25,
+    "windows": [
+      {
+        "wM": 1.5,
+        "hM": 2.3,
+        "bottomM": 1.5
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.9,
+        "hM": 3.9
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Witte gevel, blauwe deur met bovenlicht en trapje. Linkergrens net buiten beeld, breedte afgeleid via 67.jpg. Schaal panorama WOv te klein (maaiveld y490 i.p.v. 422, gevel 59-61 287 px voor 5,3 m): gerekend met ca. 54 px/m i.p.v. 40,8.",
+    "layout": "raam deur"
+  },
+  {
+    "id": "59-61",
+    "visibleFacadeWidthM": 5.3,
+    "windows": [
+      {
+        "wM": 2.05,
+        "hM": 2.3,
+        "bottomM": 1.15
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.9,
+        "hM": 3.95
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Bakstenen gevel, een breed raam en groene deur met bovenlicht; lijkt een woning ondanks twee nummers. Gemeten op 63.jpg met gecorrigeerde schaal ca. 54 px/m (zie 63); op 59-61.jpg valt de deur buiten beeld.",
+    "layout": "raam deur"
+  },
+  {
+    "id": "57",
+    "visibleFacadeWidthM": 6.0,
+    "windows": [
+      {
+        "wM": 1.0,
+        "hM": 1.5,
+        "bottomM": 1.0
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 2.8
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Gevel volledig vervaagd (privacy-blur van Google) op 57.jpg en 55.jpg. Op 63.jpg is enkel de linkerrand te zien: grijze stenen benedenverdieping met een raam met rolluik. Aantal ramen en deur geschat, breedte = GRB. Nagekeken 2026-12-04: raam met rolluik ca. 1,0 x 1,5 m (niet geblurd op het adresbeeld). Toewijzing nog twijfelachtig (zijstraat rechts).",
+    "layout": "deur raam"
+  },
+  {
+    "id": "55",
+    "visibleFacadeWidthM": 6.0,
+    "windows": [
+      {
+        "wM": 1.1,
+        "hM": 1.75,
+        "bottomM": 1.2
+      },
+      {
+        "wM": 1.1,
+        "hM": 1.75,
+        "bottomM": 1.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 2.8
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": true,
+    "notes": "Rode baksteen met erker op de verdieping, twee boogramen gelijkvloers. Linkertravee zit in de privacy-blur; daar zit vermoedelijk de deur (maat geschat). Breedte = GRB, klopt met 3 traveeen.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "53",
+    "visibleFacadeWidthM": 6.9,
+    "windows": [
+      {
+        "wM": 1.05,
+        "hM": 2.4,
+        "bottomM": 2.2
+      },
+      {
+        "wM": 1.05,
+        "hM": 2.4,
+        "bottomM": 2.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 2.05,
+        "hM": 4.5
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte gevel met bruine dubbele poort met bovenlicht links, twee ramen op verhoogd gelijkvloers (keldervensters in plint niet meegeteld). Gemeten op 53.jpg, maaiveld klopt.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "51",
+    "visibleFacadeWidthM": 5.1,
+    "windows": [
+      {
+        "wM": 1.5,
+        "hM": 2.3,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 3.55
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijze gevel, houten deur met bovenlicht links, een raam rechts. Gemeten op 51.jpg, bevestigd op 53.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "49",
+    "visibleFacadeWidthM": 5.8,
+    "windows": [
+      {
+        "wM": 1.1,
+        "hM": 2.45,
+        "bottomM": 1.2
+      },
+      {
+        "wM": 1.1,
+        "hM": 2.45,
+        "bottomM": 1.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.9,
+        "hM": 3.65
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Gele baksteen, drie gelijke boogtraveeen: deur met bovenlicht links, twee ramen.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "47",
+    "visibleFacadeWidthM": 6.6,
+    "windows": [
+      {
+        "wM": 1.8,
+        "hM": 2.5,
+        "bottomM": 1.45
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.25,
+        "hM": 4.1
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rode baksteen met witte banden, hoge rondboogdeur links, breed raam onder erker rechts.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "45",
+    "visibleFacadeWidthM": 5.2,
+    "windows": [
+      {
+        "wM": 1.1,
+        "hM": 2.5,
+        "bottomM": 1.5
+      },
+      {
+        "wM": 1.1,
+        "hM": 2.5,
+        "bottomM": 1.5
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.15,
+        "hM": 3.95
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijze stenen gevel, deur in portiek links (maat = buitenopening met bovenlicht), twee ramen met rolluik dicht.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "43",
+    "visibleFacadeWidthM": 5.5,
+    "windows": [
+      {
+        "wM": 1.0,
+        "hM": 2.6,
+        "bottomM": 1.35
+      },
+      {
+        "wM": 1.0,
+        "hM": 2.6,
+        "bottomM": 1.35
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.95,
+        "hM": 3.9
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Deur links, twee ramen onder de blauwe erker, rolluiken dicht. Grens met 45 aan de stenen pilaster naast de donkere deur.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "41",
+    "visibleFacadeWidthM": 5.75,
+    "windows": [
+      {
+        "wM": 1.75,
+        "hM": 2.45,
+        "bottomM": 1.35
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.1,
+        "hM": 3.8
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Beige gevel, deur in portiek met trapje links, een breed raam met rolluik half neer.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "39",
+    "visibleFacadeWidthM": 6.6,
+    "windows": [
+      {
+        "wM": 1.4,
+        "hM": 2.7,
+        "bottomM": 1.55
+      },
+      {
+        "wM": 1.4,
+        "hM": 2.7,
+        "bottomM": 1.55
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.55,
+        "hM": 4.2
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Gele baksteen, brede deur met bovenlicht links en twee ramen, alle drie in witte stenen omlijsting. Keldervensters niet meegeteld.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "37",
+    "visibleFacadeWidthM": 5.45,
+    "windows": [
+      {
+        "wM": 1.0,
+        "hM": 2.3,
+        "bottomM": 1.4
+      },
+      {
+        "wM": 1.0,
+        "hM": 2.3,
+        "bottomM": 1.4
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 3.7
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte gevel, deur links, twee ramen met rolluik grotendeels dicht. Beeld met lage resolutie (28 px/m).",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "35",
+    "visibleFacadeWidthM": 6.5,
+    "windows": [
+      {
+        "wM": 1.95,
+        "hM": 1.7,
+        "bottomM": 0.15
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.5,
+        "hM": 2.9
+      },
+      {
+        "type": "deur",
+        "wM": 1.5,
+        "hM": 2.9
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Sierlijke gevel met twee rode dubbele deuren (links en rechts) en in het midden een laag rondboogvenster met smeedijzeren rooster tot bijna op de stoep (mogelijk souterrain, toch als raam meegeteld).",
+    "layout": "deur raam deur"
+  },
+  {
+    "id": "33",
+    "visibleFacadeWidthM": 6.65,
+    "windows": [
+      {
+        "wM": 1.0,
+        "hM": 2.7,
+        "bottomM": 1.7
+      },
+      {
+        "wM": 1.0,
+        "hM": 2.7,
+        "bottomM": 1.7
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.3,
+        "hM": 4.2
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Gele baksteen met erker op de verdieping, houten deur met bovenlicht en trap links, twee ramen.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "62",
+    "visibleFacadeWidthM": 5.8,
+    "windows": [
+      {
+        "wM": 1.35,
+        "hM": 2.2,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Tweede huis na hoekhuis 58 (deur links, raam rechts); toewijzing volgens overlays op 62.jpg en 66.jpg. Gemeten op 60.jpg: schaal van panorama ly1c veel te groot (gevels staan ca. 8 m ver, niet 3,3 m), gerekend met ca. 26 px/m i.p.v. 56 (GRB 60+62 = 10,3 m over 272 px). Op 62.jpg zelfde probleem. Nagekeken 2026-12-04: spiegelhuis van 60, op het beeld 5,5 m.",
+    "facadeWidthOverrideM": 5.5,
+    "layout": "deur raam"
+  },
+  {
+    "id": "60",
+    "visibleFacadeWidthM": 4.65,
+    "windows": [
+      {
+        "wM": 1.35,
+        "hM": 2.2,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Eerste huis na hoekhuis 58, spiegelbeeld van 62 (deur links, raam rechts), bevestigd op 60-links en 60-rechts. Schaal gecorrigeerd naar ca. 26 px/m (zie 62); GRB geeft 6,9 m maar de zichtbare scheiding (regenpijp) ligt smaller. Nagekeken 2026-12-04: spiegelhuis van 62, kadaster verdeelt 10,3 m ongelijk; op het beeld 4,8 m.",
+    "facadeWidthOverrideM": 4.8,
+    "layout": "deur raam"
+  },
+  {
+    "id": "58",
+    "visibleFacadeWidthM": 11.3,
+    "windows": [
+      {
+        "wM": 1.0,
+        "hM": 2.5,
+        "bottomM": 1.15
+      },
+      {
+        "wM": 2.4,
+        "hM": 2.5,
+        "bottomM": 1.15
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.35,
+        "hM": 3.6
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Wit hoekhuis met erker; voordeur in het midden met trap, smal raam links, breed drieledig raam rechts. Zijgevel in de zijstraat niet meegeteld. Gemeten op 58-2.jpg; schaal daar te groot (maaiveld y405 i.p.v. 478), gerekend met ca. 32 px/m i.p.v. 63.",
+    "layout": "raam deur raam"
+  },
+  {
+    "id": "56",
+    "visibleFacadeWidthM": 5.0,
+    "windows": [
+      {
+        "wM": 2.2,
+        "hM": 2.1,
+        "bottomM": 0.4
+      },
+      {
+        "wM": 1.2,
+        "hM": 2.0,
+        "bottomM": 0.4
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 2.3
+      }
+    ],
+    "sillLine": false,
+    "buildingKind": "winkel",
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Hoekgebouw met kruidenierswinkel Memnun, gevel valt buiten het loodrechte beeld; alleen schuin gezien. Winkelpui (deur + etalage) lijkt op de hoek/zijstraat te liggen, langs de Dirk Martensstraat een smallere gevel met een glazen pui. Alle maten geschat, breedte = GRB.",
+    "layout": "raam deur raam"
+  },
+  {
+    "id": "54",
+    "visibleFacadeWidthM": 5.5,
+    "windows": [
+      {
+        "wM": 0.95,
+        "hM": 2.4,
+        "bottomM": 0.7
+      },
+      {
+        "wM": 0.95,
+        "hM": 2.4,
+        "bottomM": 0.7
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 3.2
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rode baksteen met witte banden, deur links en twee ramen. Gemeten op 52.jpg; schaal panorama X9Cg te groot (maaiveld y440 i.p.v. 517), gerekend met ca. 50 px/m i.p.v. 78,9 (GRB 52 en 54 elk ca. 275 px voor 5,4 m).",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "52",
+    "visibleFacadeWidthM": 5.5,
+    "windows": [
+      {
+        "wM": 1.55,
+        "hM": 2.5,
+        "bottomM": 0.7
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.9,
+        "hM": 3.2
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Witte gevel, deur met bovenlicht links, een raam met rolluik half neer (rolluikdeel meegeteld). Schaal gecorrigeerd naar ca. 50 px/m (zie 54).",
+    "layout": "deur raam"
+  },
+  {
+    "id": "50",
+    "visibleFacadeWidthM": 5.0,
+    "windows": [
+      {
+        "wM": 1.45,
+        "hM": 2.3,
+        "bottomM": 0.8
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.9,
+        "hM": 3.1
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rode baksteen, rode deur met bovenlicht links, een raam met rolluikkast. Schaal licht gecorrigeerd (maaiveld y445 i.p.v. 466, GRB-breedte 5,1 m over 245 px): ca. 49 px/m i.p.v. 58,6.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "48",
+    "visibleFacadeWidthM": 5.8,
+    "windows": [
+      {
+        "wM": 1.0,
+        "hM": 2.35,
+        "bottomM": 0.85
+      },
+      {
+        "wM": 1.0,
+        "hM": 2.35,
+        "bottomM": 0.85
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.95,
+        "hM": 3.3
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Grijze crepi/granito gevel, deur links, twee witte ramen met boogje. Schaal gecorrigeerd naar ca. 67 px/m i.p.v. 79,9 (maaiveld y495 i.p.v. 520, GRB 6,0 m).",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "46",
+    "visibleFacadeWidthM": 6.9,
+    "windows": [
+      {
+        "wM": 2.0,
+        "hM": 2.7,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.15,
+        "hM": 4.2
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Huisnummer 46 zichtbaar naast de witte deur met bovenlicht; breed raam onder balkon, rolluik deels neer (meegeteld). Schaal gecorrigeerd naar ca. 48,5 px/m i.p.v. 58 (maaiveld y442 i.p.v. 465, GRB 6,96 m over 335 px).",
+    "layout": "deur raam"
+  },
+  {
+    "id": "44",
+    "visibleFacadeWidthM": 5.2,
+    "windows": [
+      {
+        "wM": 0.88,
+        "hM": 2.54,
+        "bottomM": 2.49
+      },
+      {
+        "wM": 0.88,
+        "hM": 2.54,
+        "bottomM": 2.49
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.3,
+        "hM": 4.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": true,
+    "notes": "Witte gevel met hoog verhoogd gelijkvloers: smalle rondboogdeur met hoog glazen bovenlicht, twee rondboogramen; twee keldervensters in de plint niet meegeteld. Schaal gecorrigeerd naar ca. 48,5 px/m (zie 46). Nagekeken 2026-12-04: deur (met trap) tot ongeveer raamhoogte, niet hoger. Verhoogd gelijkvloers met trap: ramen- en deurhoogte ter plaatse nakijken.",
+    "facadeWidthOverrideM": 5.07,
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "42-42A",
+    "visibleFacadeWidthM": 8.4,
+    "windows": [
+      {
+        "wM": 3.0,
+        "hM": 2.0,
+        "bottomM": 0.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "garage",
+        "wM": 2.8,
+        "hM": 2.9
+      },
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 2.1
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "winkel",
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Twee delen: links een garagepoort (smeedijzeren hek), rechts winkel 'klein duimpje' met donkere granieten pui en glas; rechterrand buiten beeld, breedte = GRB. Etalage en winkeldeur geschat. Rondboogramen boven de winkel (2) en ramen achter het balkon boven de garage (2) als verdieping beschouwd en niet meegeteld; mogelijk bel-etage zoals bij 44. Schaal ca. 50 px/m i.p.v. 56,3 (maaiveld y440 i.p.v. 461).",
+    "layout": "deur raam deur"
+  },
+  {
+    "id": "40",
+    "visibleFacadeWidthM": 7.0,
+    "windows": [
+      {
+        "wM": 2.1,
+        "hM": 2.45,
+        "bottomM": 2.45
+      },
+      {
+        "wM": 2.4,
+        "hM": 1.3,
+        "bottomM": 0.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 2.35,
+        "hM": 3.0
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": true,
+    "notes": "Neogotische gevel in breuksteen: brede rondboog dubbele deur links (op 40-2.jpg), neogotisch raam op bel-etage en een groot rondboogvenster in de plint (souterrain, toch meegeteld omdat het groot is). Gevel staat over twee beelden verdeeld; breedte geschat. Schaal ca. 48 px/m i.p.v. 56 (maaiveld y440 i.p.v. 461). Nagekeken 2026-12-04: souterrain + bel-etage, ter plaatse nakijken.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "38",
+    "visibleFacadeWidthM": 10.5,
+    "windows": [
+      {
+        "wM": 2.0,
+        "hM": 2.45,
+        "bottomM": 1.05
+      },
+      {
+        "wM": 0.95,
+        "hM": 2.35,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.1,
+        "hM": 3.6
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Bruine natuursteen, groot rondboograam met sculptuur, kleiner rondboograam en rondboogdeur links. De deur staat alleen op 38-links (en 34-rechts) en is geschat naar het kleine raam. Linkerdeel buiten beeld, breedte tussen zichtbaar en GRB (10,9 m). Schaal ca. 48 px/m i.p.v. 54,6 (maaiveld y440 i.p.v. 457).",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "32",
+    "visibleFacadeWidthM": 4.8,
+    "windows": [],
+    "doors": [
+      {
+        "type": "garage",
+        "wM": 2.1,
+        "hM": 2.15
+      },
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 2.15
+      }
+    ],
+    "sillLine": false,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Bakstenen huis links naast 34: groene garagepoort en inspringende inkom, geen ramen op het gelijkvloers, geen vensterbank. Linkerrand net buiten beeld.",
+    "layout": "deur deur"
+  },
+  {
+    "id": "30",
+    "visibleFacadeWidthM": 5.4,
+    "windows": [
+      {
+        "wM": 1.4,
+        "hM": 2.2,
+        "bottomM": 0.9
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 2.6
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Gevel valt buiten het loodrechte beeld en is op 32-links volledig vervaagd (privacy-blur); enkel een trapje aan de rechterkant zichtbaar. Ramen en deur geschat, breedte = GRB.",
+    "layout": "raam deur"
+  }
+]

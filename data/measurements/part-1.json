@@ -1,0 +1,788 @@
+[
+  {
+    "id": "101",
+    "visibleFacadeWidthM": 5.0,
+    "windows": [
+      {
+        "wM": 1.65,
+        "hM": 2.25,
+        "bottomM": 0.85
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.1
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Baksteenhuis naast de kapel op de hoek, links van de apotheek (99). GRB-lijnen 1-2 m verschoven en schaal te groot (maaiveld zichtbaar op y 372 i.p.v. 414); schaal herrekend uit het zichtbare maaiveld. Maten vooral van 99.jpg en 97.jpg. Smal zijdeel naar de kapel zonder raam op het gelijkvloers (bevestigd op 101-rechts). Deur met bovenlicht in boogomlijsting.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "99",
+    "visibleFacadeWidthM": 4.4,
+    "windows": [
+      {
+        "wM": 1.85,
+        "hM": 2.2,
+        "bottomM": 0.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 2.5
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "winkel",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Apotheek: etalage en winkeldeur in een beige stenen winkelpui, etalage bijna tot op de grond, geen doorlopende vensterbank. Schaal herrekend uit het zichtbare maaiveld (gele lijn ligt te laag). Nagekeken 2026-12-04: lichtjeslijn langs de onderkant van de etalage.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "97",
+    "visibleFacadeWidthM": 4.4,
+    "windows": [
+      {
+        "wM": 1.3,
+        "hM": 2.1,
+        "bottomM": 1.0
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.1
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte deur met bovenlicht in boogomlijsting, 1 raam met stenen vensterbank. Schaal herrekend uit het zichtbare maaiveld; gemiddelde van 97.jpg en 99.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "94-96-98",
+    "visibleFacadeWidthM": 11.5,
+    "windows": [
+      {
+        "wM": 3.3,
+        "hM": 2.3,
+        "bottomM": 0.3
+      },
+      {
+        "wM": 3.3,
+        "hM": 2.3,
+        "bottomM": 0.3
+      },
+      {
+        "wM": 3.3,
+        "hM": 2.3,
+        "bottomM": 0.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.2,
+        "hM": 2.3
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "winkel",
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Winkelpand Bloemenrijk De Smet met etalages tussen stenen pijlers; groene zonneschermen verbergen de bovenkant van de ramen. De camera stond veel dichter bij deze gevel dan het GRB aangeeft (ca. 91 px/m), dus maar ca. 7 m van de gevel in beeld en geen schuin beeld: 1 volledige etalage (3,6 m) gezien, aantal etalages en plaats/maat van de inkomdeur geschat. Breedte = GRB.",
+    "layout": "raam raam deur raam"
+  },
+  {
+    "id": "95",
+    "visibleFacadeWidthM": 4.4,
+    "windows": [
+      {
+        "wM": 2.2,
+        "hM": 2.0,
+        "bottomM": 0.45
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.7,
+        "hM": 2.45
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Breed laag raam (bord te koop/te huur in 2009) en smalle deur met klein bovenlicht. Maten van 93.jpg en 99.jpg, schaal herrekend uit het zichtbare maaiveld.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "93",
+    "visibleFacadeWidthM": 4.2,
+    "windows": [
+      {
+        "wM": 1.2,
+        "hM": 1.95,
+        "bottomM": 1.1
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.77,
+        "hM": 3.05
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte deur met boogbovenlicht, 1 raam met boogvormig kozijn. Maten van 91.jpg en 93.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "92",
+    "visibleFacadeWidthM": 8.2,
+    "windows": [],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 4.9,
+        "hM": 3.4
+      },
+      {
+        "type": "poort",
+        "wM": 2.25,
+        "hM": 3.25
+      }
+    ],
+    "sillLine": false,
+    "buildingKind": "garage/bedrijf",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Gelijkvloers is parking (bord PARKING Bloemenrijk): brede opening met groen hekwerk en rechts een open doorgang onder het gebouw, beide als poort geteld. Huis bepaald via nummervolgorde; GRB-lijnen sterk verschoven (camera stond dicht bij deze straatkant, schaal herrekend: ca. 67 px/m).",
+    "layout": "deur deur"
+  },
+  {
+    "id": "91",
+    "visibleFacadeWidthM": 4.3,
+    "windows": [
+      {
+        "wM": 1.2,
+        "hM": 2.0,
+        "bottomM": 1.1
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.75,
+        "hM": 3.1
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Donkere houten deur met boogbovenlicht, 1 raam met boogvormig kozijn. Tweeling met 93.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "89",
+    "visibleFacadeWidthM": 4.1,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 2.4
+      },
+      {
+        "type": "garage",
+        "wM": 2.0,
+        "hM": 2.4
+      }
+    ],
+    "sillLine": false,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Gele baksteen; gelijkvloers ca. 1,5-2 m ingesprongen met voordeur en garagepoort, geen ramen. Maten op het teruggezette vlak, garagepoort smal (ca. 2 m).",
+    "layout": "deur deur"
+  },
+  {
+    "id": "90",
+    "visibleFacadeWidthM": 4.4,
+    "windows": [
+      {
+        "wM": 0.95,
+        "hM": 2.3,
+        "bottomM": 0.8
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.15
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Lichtere baksteen, houten deur met bovenlicht, 1 hoog raam met houten luiken links en rechts. Huis bepaald via nummervolgorde (GRB-lijnen 1,5-2 m verschoven); maten bevestigd op 88.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "87-1032L",
+    "visibleFacadeWidthM": 4.0,
+    "windows": [],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 3.4,
+        "hM": 3.1
+      }
+    ],
+    "sillLine": false,
+    "buildingKind": "garage/bedrijf",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Open doorrit zonder poort naar het achterliggende bedrijf Bloemenrijk De Smet; 1032L is dat achterliggend bedrijf, geen eigen gevel. Groot reclamebord boven de doorrit; contour rond de doorritopening als poort geteld."
+  },
+  {
+    "id": "88",
+    "visibleFacadeWidthM": 4.7,
+    "windows": [
+      {
+        "wM": 0.87,
+        "hM": 2.45,
+        "bottomM": 0.65
+      },
+      {
+        "wM": 0.87,
+        "hM": 2.45,
+        "bottomM": 0.65
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.1
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Donkere baksteen, deur met bovenlicht en 2 hoge ramen (rolluikkast bovenaan) onder bogen. Maten van 88.jpg en 90.jpg, schaal herrekend uit het zichtbare maaiveld.",
+    "layout": "deur raam raam"
+  },
+  {
+    "id": "85",
+    "visibleFacadeWidthM": 3.9,
+    "windows": [
+      {
+        "wM": 1.15,
+        "hM": 2.05,
+        "bottomM": 1.0
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.7,
+        "hM": 3.1
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Groenblauwe deur met boogbovenlicht; rolluik dicht, raam gemeten op de omlijsting. Bevestigd op 83.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "83",
+    "visibleFacadeWidthM": 4.2,
+    "windows": [
+      {
+        "wM": 1.13,
+        "hM": 2.05,
+        "bottomM": 1.0
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.7,
+        "hM": 2.9
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijze deur met boogbovenlicht, 1 raam onder boog. Blauwe bestelwagen voor het beeld bedekt alleen de stoep.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "86",
+    "visibleFacadeWidthM": 4.3,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.35,
+        "hM": 2.6
+      },
+      {
+        "type": "garage",
+        "wM": 2.3,
+        "hM": 2.6
+      }
+    ],
+    "sillLine": false,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Houten pui over bijna de hele gelijkvloerse gevel: voordeur met matglazen zijlicht en garagepoort onder een doorlopend bovenlicht, in natuurstenen omlijsting. Geen vensterbank.",
+    "layout": "deur deur"
+  },
+  {
+    "id": "81",
+    "visibleFacadeWidthM": 4.0,
+    "windows": [
+      {
+        "wM": 1.15,
+        "hM": 2.0,
+        "bottomM": 1.05
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.7,
+        "hM": 3.05
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Donkere baksteen, houten deur met bovenlicht, rolluik half neer. Bestelwagen bedekt de plint, maaiveld afgeleid van de buren; bevestigd op 83.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "84",
+    "visibleFacadeWidthM": 4.3,
+    "windows": [
+      {
+        "wM": 1.05,
+        "hM": 2.05,
+        "bottomM": 0.7
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.75,
+        "hM": 2.8
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Crèmekleurige bepleisterde gevel, donkere deur en 1 raam met rolluikkast. Maten van 86.jpg, bevestigd op 84.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "79",
+    "visibleFacadeWidthM": 4.0,
+    "windows": [
+      {
+        "wM": 2.15,
+        "hM": 2.1,
+        "bottomM": 0.45
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 2.6
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "winkel",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Krantenwinkel: etalage en winkeldeur in één pui met stenen omlijsting, lage bakstenen plint onder de etalage.",
+    "layout": "raam deur"
+  },
+  {
+    "id": "82",
+    "visibleFacadeWidthM": 4.5,
+    "windows": [
+      {
+        "wM": 1.9,
+        "hM": 2.25,
+        "bottomM": 0.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.95,
+        "hM": 2.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Gelijkvloers lijkt een oude winkelpui: breed laag raam met gordijnen en links een inkomdeur met matglas. Huis staat op elk beeld half buiten kader (80.jpg, 82.jpg, 86.jpg); breedte en deurbreedte samengesteld/geschat.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "77",
+    "visibleFacadeWidthM": 3.7,
+    "windows": [
+      {
+        "wM": 2.0,
+        "hM": 1.35,
+        "bottomM": 1.0
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.7,
+        "hM": 2.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Bruine baksteen, witte deur met bovenlicht, breed raam (rolluik deels neer) met stenen vensterbank.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "80",
+    "visibleFacadeWidthM": 3.6,
+    "windows": [
+      {
+        "wM": 1.0,
+        "hM": 2.0,
+        "bottomM": 0.85
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.7,
+        "hM": 2.85
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Wit geschilderde (afbladderende) baksteen, witte deur met boogbovenlicht, rolluik dicht. In 2009 te koop: huis is sindsdien mogelijk verbouwd.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "75",
+    "visibleFacadeWidthM": 5.4,
+    "windows": [
+      {
+        "wM": 2.65,
+        "hM": 1.4,
+        "bottomM": 0.95
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.75,
+        "hM": 2.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijze baksteen met natuurstenen plint, houten deur met glas, breed raam met rolluik grotendeels neer.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "78",
+    "visibleFacadeWidthM": 3.65,
+    "windows": [
+      {
+        "wM": 1.7,
+        "hM": 1.6,
+        "bottomM": 0.8
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.75,
+        "hM": 2.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Bruine baksteen, houten deur met ruitjesglas in stenen omlijsting, 1 raam (rolluik half neer). Maten van 78.jpg en 80.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "76",
+    "visibleFacadeWidthM": 3.9,
+    "windows": [
+      {
+        "wM": 1.8,
+        "hM": 1.3,
+        "bottomM": 0.95
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.75,
+        "hM": 2.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rolluik dicht. Deur valt links buiten het loodrechte beeld (te zien op 76-links en 74.jpg); deurmaat overgenomen van de buren 74/78. Breedte geschat uit 74.jpg en 76.jpg.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "73",
+    "visibleFacadeWidthM": 5.78,
+    "windows": [
+      {
+        "wM": 1.85,
+        "hM": 2.6,
+        "bottomM": 1.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 2.6
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Baksteen met natuurstenen omlijstingen en hoge stenen plint met kelderraampje; raam staat hoog boven de stoep. Deur boven treden, onder een luifel, links deels achter een pilaster: breedte geschat, hoogte vanaf de dorpel; bovenlicht boven de luifel niet meegeteld. GRB-breedte 5,8 m, zichtbaar ca. 4,4 m (bevestigd op 75.jpg). Schaal herrekend: gele lijn lag 34 px te hoog. Nagekeken 2026-12-04: raam onderkant ca. 1,2 m (was 2,0 m te hoog geschat), maten herschaald op gevelbreedte.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "74",
+    "visibleFacadeWidthM": 4.5,
+    "windows": [
+      {
+        "wM": 2.1,
+        "hM": 1.3,
+        "bottomM": 0.95
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.73,
+        "hM": 2.9
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rechterhuis van een rode tweeling (72-74): witte deur met bovenlicht, breed raam met rolluik half neer. Nummer bepaald via de volgorde 70-72-74-76-78-80 (op 74-rechts zichtbaar); GRB-lijnen 2 m verschoven.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "72",
+    "visibleFacadeWidthM": 4.0,
+    "windows": [
+      {
+        "wM": 1.7,
+        "hM": 1.7,
+        "bottomM": 1.0
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 2.8
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Linkerhuis van een rode tweeling (72-74): donkere deur met sierglas, 1 raam met gordijnen. Witte aanhangwagen bedekt de onderkant van de deur. Nummer bepaald via de volgorde.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "69-71",
+    "visibleFacadeWidthM": 15.8,
+    "windows": [
+      {
+        "wM": 3.8,
+        "hM": 2.1,
+        "bottomM": 0.55
+      },
+      {
+        "wM": 2.9,
+        "hM": 2.05,
+        "bottomM": 0.6
+      },
+      {
+        "wM": 2.9,
+        "hM": 2.05,
+        "bottomM": 0.6
+      }
+    ],
+    "doors": [
+      {
+        "type": "garage",
+        "wM": 3.2,
+        "hM": 2.6
+      },
+      {
+        "type": "deur",
+        "wM": 1.0,
+        "hM": 2.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "appartementsgebouw",
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Appartementsgebouw met grote ramen op het gelijkvloers en in het midden een rolluik tot op de grond (garage of winkel). Ca. 11,6 m zichtbaar; de rest (ca. 4 m) valt rechts buiten beeld en er is geen schuin beeld: het derde raam en de inkomdeur zijn geschat. Breedte = GRB.",
+    "layout": "raam deur raam raam deur"
+  },
+  {
+    "id": "70",
+    "visibleFacadeWidthM": 4.4,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 2.8
+      },
+      {
+        "type": "garage",
+        "wM": 1.85,
+        "hM": 2.8
+      }
+    ],
+    "sillLine": false,
+    "buildingKind": "rijhuis",
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Beige baksteen. Witte aanhangwagen bedekt de onderste helft van het gelijkvloers op alle beelden. Blauwgroen paneel rechts geïnterpreteerd als smalle garagepoort, kan ook een raam met dicht rolluik zijn; maaiveld geschat.",
+    "layout": "deur deur"
+  },
+  {
+    "id": "68",
+    "visibleFacadeWidthM": 4.5,
+    "windows": [
+      {
+        "wM": 1.37,
+        "hM": 2.15,
+        "bottomM": 1.1
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.73,
+        "hM": 2.85
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Grijze stenen gevel met blauwe deur boven treden (hoogte vanaf de dorpel) en 1 raam met dicht rolluik. Linkergrens buiten het loodrechte beeld, breedte geschat; 68-links bevestigt 1 deur + 1 raam.",
+    "layout": "deur raam"
+  },
+  {
+    "id": "66",
+    "visibleFacadeWidthM": 4.1,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.71,
+        "hM": 2.1
+      },
+      {
+        "type": "garage",
+        "wM": 1.8,
+        "hM": 2.1
+      }
+    ],
+    "sillLine": false,
+    "buildingKind": "appartementsgebouw",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Appartementsgebouw in bruine baksteen met balkons; gelijkvloers enkel inkomdeur (met brievenbussen) en witte garagepoort in natuursteenbekleding, geen vensterbank. Huis bepaald via nummervolgorde (GRB-lijnen 1-2 m verschoven).",
+    "layout": "deur deur"
+  },
+  {
+    "id": "64",
+    "visibleFacadeWidthM": 4.1,
+    "windows": [
+      {
+        "wM": 1.17,
+        "hM": 2.0,
+        "bottomM": 1.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.67,
+        "hM": 2.75
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Lichtgrijze bepleisterde gevel, witte deur met bovenlicht boven een hoge trede (hoogte vanaf de dorpel), 1 raam. Auto op de voorgrond bedekt alleen de stoep.",
+    "layout": "deur raam"
+  }
+]

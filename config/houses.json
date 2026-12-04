@@ -1,0 +1,6121 @@
+[
+  {
+    "id": "101",
+    "numbers": [
+      "101"
+    ],
+    "side": "odd",
+    "order": 0,
+    "chainageM": -151.8,
+    "facadeWidthM": 5,
+    "grbFacadeWidthM": 5,
+    "windows": [
+      {
+        "wM": 1.65,
+        "hM": 2.25,
+        "bottomM": 0.85
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.1
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 6.2,
+      "doorsM": 5.3,
+      "routingM": 1,
+      "subtotalM": 15,
+      "marginM": 3,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "1qro0hrh4XUQNz2V8KhXAw",
+      "heading": 307.2,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Baksteenhuis naast de kapel op de hoek, links van de apotheek (99). GRB-lijnen 1-2 m verschoven en schaal te groot (maaiveld zichtbaar op y 372 i.p.v. 414); schaal herrekend uit het zichtbare maaiveld. Maten vooral van 99.jpg en 97.jpg. Smal zijdeel naar de kapel zonder raam op het gelijkvloers (bevestigd op 101-rechts). Deur met bovenlicht in boogomlijsting."
+  },
+  {
+    "id": "99",
+    "numbers": [
+      "99"
+    ],
+    "side": "odd",
+    "order": 1,
+    "chainageM": -147.2,
+    "facadeWidthM": 4.41,
+    "grbFacadeWidthM": 4.41,
+    "windows": [
+      {
+        "wM": 1.85,
+        "hM": 2.21,
+        "bottomM": 0.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 2.51
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 1.7,
+      "windowsM": 6.3,
+      "doorsM": 5.3,
+      "routingM": 1,
+      "subtotalM": 14.3,
+      "marginM": 2.9,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "lqKOUA5mNFOQ-zQSsPJw5Q",
+      "heading": 307.2,
+      "fov": 98
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Apotheek: etalage en winkeldeur in een beige stenen winkelpui, etalage bijna tot op de grond, geen doorlopende vensterbank. Schaal herrekend uit het zichtbare maaiveld (gele lijn ligt te laag). Nagekeken 2026-12-04: lichtjeslijn langs de onderkant van de etalage."
+  },
+  {
+    "id": "97",
+    "numbers": [
+      "97"
+    ],
+    "side": "odd",
+    "order": 2,
+    "chainageM": -142.9,
+    "facadeWidthM": 4.65,
+    "grbFacadeWidthM": 4.65,
+    "windows": [
+      {
+        "wM": 1.37,
+        "hM": 2.22,
+        "bottomM": 1.06
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 3.28
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.4,
+      "windowsM": 5.8,
+      "doorsM": 5.3,
+      "routingM": 1,
+      "subtotalM": 14.5,
+      "marginM": 2.9,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "lqKOUA5mNFOQ-zQSsPJw5Q",
+      "heading": 307.2,
+      "fov": 79
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte deur met bovenlicht in boogomlijsting, 1 raam met stenen vensterbank. Schaal herrekend uit het zichtbare maaiveld; gemiddelde van 97.jpg en 99.jpg."
+  },
+  {
+    "id": "94-96-98",
+    "numbers": [
+      "94",
+      "96",
+      "98"
+    ],
+    "side": "even",
+    "order": 3,
+    "chainageM": -140.5,
+    "facadeWidthM": 11.54,
+    "grbFacadeWidthM": 11.54,
+    "windows": [
+      {
+        "wM": 3.31,
+        "hM": 2.31,
+        "bottomM": 0.3
+      },
+      {
+        "wM": 3.31,
+        "hM": 2.31,
+        "bottomM": 0.3
+      },
+      {
+        "wM": 3.31,
+        "hM": 2.31,
+        "bottomM": 0.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.2,
+        "hM": 2.61
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "raam",
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 0.4,
+      "windowsM": 23.8,
+      "doorsM": 5.8,
+      "routingM": 2,
+      "subtotalM": 32,
+      "marginM": 6.4,
+      "neededLitM": 39
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": "50.9407699,4.0312914",
+    "streetview": {
+      "panoId": "lqKOUA5mNFOQ-zQSsPJw5Q",
+      "heading": 127.2,
+      "fov": 92
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Winkelpand Bloemenrijk De Smet met etalages tussen stenen pijlers; groene zonneschermen verbergen de bovenkant van de ramen. De camera stond veel dichter bij deze gevel dan het GRB aangeeft (ca. 91 px/m), dus maar ca. 7 m van de gevel in beeld en geen schuin beeld: 1 volledige etalage (3,6 m) gezien, aantal etalages en plaats/maat van de inkomdeur geschat. Breedte = GRB."
+  },
+  {
+    "id": "95",
+    "numbers": [
+      "95"
+    ],
+    "side": "odd",
+    "order": 4,
+    "chainageM": -138.5,
+    "facadeWidthM": 4.62,
+    "grbFacadeWidthM": 4.62,
+    "windows": [
+      {
+        "wM": 2.31,
+        "hM": 2.1,
+        "bottomM": 0.47
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.74,
+        "hM": 2.57
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.6,
+      "windowsM": 6.5,
+      "doorsM": 4.9,
+      "routingM": 1,
+      "subtotalM": 14,
+      "marginM": 2.8,
+      "neededLitM": 17
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "lqKOUA5mNFOQ-zQSsPJw5Q",
+      "heading": 307.2,
+      "fov": 118
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Breed laag raam (bord te koop/te huur in 2009) en smalle deur met klein bovenlicht. Maten van 93.jpg en 99.jpg, schaal herrekend uit het zichtbare maaiveld."
+  },
+  {
+    "id": "93",
+    "numbers": [
+      "93"
+    ],
+    "side": "odd",
+    "order": 5,
+    "chainageM": -134,
+    "facadeWidthM": 4.82,
+    "grbFacadeWidthM": 4.82,
+    "windows": [
+      {
+        "wM": 1.38,
+        "hM": 2.24,
+        "bottomM": 1.26
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.88,
+        "hM": 3.5
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 5.9,
+      "doorsM": 5.4,
+      "routingM": 1,
+      "subtotalM": 14.8,
+      "marginM": 3,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "9nW9-95158dcEFtJSd7xXg",
+      "heading": 307.2,
+      "fov": 98
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte deur met boogbovenlicht, 1 raam met boogvormig kozijn. Maten van 91.jpg en 93.jpg."
+  },
+  {
+    "id": "92",
+    "numbers": [
+      "92"
+    ],
+    "side": "even",
+    "order": 6,
+    "chainageM": -131.3,
+    "facadeWidthM": 7.54,
+    "grbFacadeWidthM": 7.54,
+    "windows": [],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 4.51,
+        "hM": 3.13
+      },
+      {
+        "type": "poort",
+        "wM": 2.07,
+        "hM": 2.99
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "deur"
+    ],
+    "buildingKind": "garage/bedrijf",
+    "estimate": {
+      "sillM": 1,
+      "windowsM": 0,
+      "doorsM": 15.6,
+      "routingM": 1,
+      "subtotalM": 17.6,
+      "marginM": 3.5,
+      "neededLitM": 22
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "9nW9-95158dcEFtJSd7xXg",
+      "heading": 127.2,
+      "fov": 111
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Gelijkvloers is parking (bord PARKING Bloemenrijk): brede opening met groen hekwerk en rechts een open doorgang onder het gebouw, beide als poort geteld. Huis bepaald via nummervolgorde; GRB-lijnen sterk verschoven (camera stond dicht bij deze straatkant, schaal herrekend: ca. 67 px/m)."
+  },
+  {
+    "id": "91",
+    "numbers": [
+      "91"
+    ],
+    "side": "odd",
+    "order": 7,
+    "chainageM": -129.4,
+    "facadeWidthM": 4.63,
+    "grbFacadeWidthM": 4.63,
+    "windows": [
+      {
+        "wM": 1.29,
+        "hM": 2.15,
+        "bottomM": 1.18
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.81,
+        "hM": 3.33
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.5,
+      "windowsM": 5.6,
+      "doorsM": 5.1,
+      "routingM": 1,
+      "subtotalM": 14.2,
+      "marginM": 2.8,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "9nW9-95158dcEFtJSd7xXg",
+      "heading": 307.2,
+      "fov": 72
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Donkere houten deur met boogbovenlicht, 1 raam met boogvormig kozijn. Tweeling met 93."
+  },
+  {
+    "id": "89",
+    "numbers": [
+      "89"
+    ],
+    "side": "odd",
+    "order": 8,
+    "chainageM": -125,
+    "facadeWidthM": 4.54,
+    "grbFacadeWidthM": 4.54,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.89,
+        "hM": 2.66
+      },
+      {
+        "type": "garage",
+        "wM": 2.21,
+        "hM": 2.66
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.4,
+      "windowsM": 0,
+      "doorsM": 10.5,
+      "routingM": 1,
+      "subtotalM": 13,
+      "marginM": 2.6,
+      "neededLitM": 16
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "OgRny4E0jKSHWDYNNM-7Kg",
+      "heading": 307.2,
+      "fov": 104
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Gele baksteen; gelijkvloers ca. 1,5-2 m ingesprongen met voordeur en garagepoort, geen ramen. Maten op het teruggezette vlak, garagepoort smal (ca. 2 m)."
+  },
+  {
+    "id": "90",
+    "numbers": [
+      "90"
+    ],
+    "side": "even",
+    "order": 9,
+    "chainageM": -121.5,
+    "facadeWidthM": 5.59,
+    "grbFacadeWidthM": 5.59,
+    "windows": [
+      {
+        "wM": 1.21,
+        "hM": 2.92,
+        "bottomM": 1.02
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.02,
+        "hM": 3.94
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.4,
+      "windowsM": 7.1,
+      "doorsM": 6.9,
+      "routingM": 1,
+      "subtotalM": 18.3,
+      "marginM": 3.7,
+      "neededLitM": 22
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "OgRny4E0jKSHWDYNNM-7Kg",
+      "heading": 127.2,
+      "fov": 112
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Lichtere baksteen, houten deur met bovenlicht, 1 hoog raam met houten luiken links en rechts. Huis bepaald via nummervolgorde (GRB-lijnen 1,5-2 m verschoven); maten bevestigd op 88.jpg."
+  },
+  {
+    "id": "87-1032L",
+    "numbers": [
+      "87",
+      "1032L"
+    ],
+    "side": "odd",
+    "order": 10,
+    "chainageM": -120.5,
+    "facadeWidthM": 4.84,
+    "grbFacadeWidthM": 4.84,
+    "windows": [],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 4.11,
+        "hM": 3.75
+      }
+    ],
+    "sillLine": true,
+    "layout": null,
+    "buildingKind": "garage/bedrijf",
+    "estimate": {
+      "sillM": 0.7,
+      "windowsM": 0,
+      "doorsM": 10,
+      "routingM": 0.5,
+      "subtotalM": 11.2,
+      "marginM": 2.2,
+      "neededLitM": 14
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "OgRny4E0jKSHWDYNNM-7Kg",
+      "heading": 307.2,
+      "fov": 58
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Open doorrit zonder poort naar het achterliggende bedrijf Bloemenrijk De Smet; 1032L is dat achterliggend bedrijf, geen eigen gevel. Groot reclamebord boven de doorrit; contour rond de doorritopening als poort geteld."
+  },
+  {
+    "id": "88",
+    "numbers": [
+      "88"
+    ],
+    "side": "even",
+    "order": 11,
+    "chainageM": -116.2,
+    "facadeWidthM": 5.45,
+    "grbFacadeWidthM": 5.45,
+    "windows": [
+      {
+        "wM": 1.01,
+        "hM": 2.84,
+        "bottomM": 0.75
+      },
+      {
+        "wM": 1.01,
+        "hM": 2.84,
+        "bottomM": 0.75
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.93,
+        "hM": 3.59
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.5,
+      "windowsM": 13.4,
+      "doorsM": 6.6,
+      "routingM": 1.5,
+      "subtotalM": 24,
+      "marginM": 4.8,
+      "neededLitM": 29
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "OgRny4E0jKSHWDYNNM-7Kg",
+      "heading": 127.2,
+      "fov": 72
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Donkere baksteen, deur met bovenlicht en 2 hoge ramen (rolluikkast bovenaan) onder bogen. Maten van 88.jpg en 90.jpg, schaal herrekend uit het zichtbare maaiveld."
+  },
+  {
+    "id": "85",
+    "numbers": [
+      "85"
+    ],
+    "side": "odd",
+    "order": 12,
+    "chainageM": -116,
+    "facadeWidthM": 4.64,
+    "grbFacadeWidthM": 4.64,
+    "windows": [
+      {
+        "wM": 1.37,
+        "hM": 2.44,
+        "bottomM": 1.19
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.83,
+        "hM": 3.63
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.4,
+      "windowsM": 6.3,
+      "doorsM": 5.7,
+      "routingM": 1,
+      "subtotalM": 15.4,
+      "marginM": 3.1,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "OgRny4E0jKSHWDYNNM-7Kg",
+      "heading": 307.2,
+      "fov": 101
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Groenblauwe deur met boogbovenlicht; rolluik dicht, raam gemeten op de omlijsting. Bevestigd op 83.jpg."
+  },
+  {
+    "id": "83",
+    "numbers": [
+      "83"
+    ],
+    "side": "odd",
+    "order": 13,
+    "chainageM": -111.5,
+    "facadeWidthM": 4.68,
+    "grbFacadeWidthM": 4.68,
+    "windows": [
+      {
+        "wM": 1.26,
+        "hM": 2.28,
+        "bottomM": 1.11
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.78,
+        "hM": 3.39
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 5.8,
+      "doorsM": 5.3,
+      "routingM": 1,
+      "subtotalM": 14.8,
+      "marginM": 3,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "igCQQrpfFh7JMXlS7F4khA",
+      "heading": 307.2,
+      "fov": 82
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijze deur met boogbovenlicht, 1 raam onder boog. Blauwe bestelwagen voor het beeld bedekt alleen de stoep."
+  },
+  {
+    "id": "86",
+    "numbers": [
+      "86"
+    ],
+    "side": "even",
+    "order": 14,
+    "chainageM": -111,
+    "facadeWidthM": 5.47,
+    "grbFacadeWidthM": 5.47,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.72,
+        "hM": 3.31
+      },
+      {
+        "type": "garage",
+        "wM": 2.93,
+        "hM": 3.31
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 0.8,
+      "windowsM": 0,
+      "doorsM": 14.7,
+      "routingM": 1,
+      "subtotalM": 16.5,
+      "marginM": 3.3,
+      "neededLitM": 20
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "igCQQrpfFh7JMXlS7F4khA",
+      "heading": 127.2,
+      "fov": 120
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Houten pui over bijna de hele gelijkvloerse gevel: voordeur met matglazen zijlicht en garagepoort onder een doorlopend bovenlicht, in natuurstenen omlijsting. Geen vensterbank."
+  },
+  {
+    "id": "81",
+    "numbers": [
+      "81"
+    ],
+    "side": "odd",
+    "order": 15,
+    "chainageM": -107,
+    "facadeWidthM": 4.83,
+    "grbFacadeWidthM": 4.83,
+    "windows": [
+      {
+        "wM": 1.39,
+        "hM": 2.42,
+        "bottomM": 1.27
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 3.69
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 6.2,
+      "doorsM": 5.7,
+      "routingM": 1,
+      "subtotalM": 15.5,
+      "marginM": 3.1,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "igCQQrpfFh7JMXlS7F4khA",
+      "heading": 307.5,
+      "fov": 78
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Donkere baksteen, houten deur met bovenlicht, rolluik half neer. Bestelwagen bedekt de plint, maaiveld afgeleid van de buren; bevestigd op 83.jpg."
+  },
+  {
+    "id": "84",
+    "numbers": [
+      "84"
+    ],
+    "side": "even",
+    "order": 16,
+    "chainageM": -105.8,
+    "facadeWidthM": 5.37,
+    "grbFacadeWidthM": 5.37,
+    "windows": [
+      {
+        "wM": 1.31,
+        "hM": 2.56,
+        "bottomM": 0.87
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.94,
+        "hM": 3.43
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.1,
+      "windowsM": 6.4,
+      "doorsM": 6.1,
+      "routingM": 1,
+      "subtotalM": 16.6,
+      "marginM": 3.3,
+      "neededLitM": 20
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "igCQQrpfFh7JMXlS7F4khA",
+      "heading": 127.2,
+      "fov": 70
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Crèmekleurige bepleisterde gevel, donkere deur en 1 raam met rolluikkast. Maten van 86.jpg, bevestigd op 84.jpg."
+  },
+  {
+    "id": "79",
+    "numbers": [
+      "79"
+    ],
+    "side": "odd",
+    "order": 17,
+    "chainageM": -102.4,
+    "facadeWidthM": 4.69,
+    "grbFacadeWidthM": 4.69,
+    "windows": [
+      {
+        "wM": 2.52,
+        "hM": 2.46,
+        "bottomM": 0.53
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1,
+        "hM": 2.99
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 1.2,
+      "windowsM": 7.4,
+      "doorsM": 5.9,
+      "routingM": 1,
+      "subtotalM": 15.5,
+      "marginM": 3.1,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "4bFzxP8Bg3OkiklcQa7i6w",
+      "heading": 307.5,
+      "fov": 103
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Krantenwinkel: etalage en winkeldeur in één pui met stenen omlijsting, lage bakstenen plint onder de etalage."
+  },
+  {
+    "id": "82",
+    "numbers": [
+      "82"
+    ],
+    "side": "even",
+    "order": 18,
+    "chainageM": -101.1,
+    "facadeWidthM": 4.42,
+    "grbFacadeWidthM": 4.42,
+    "windows": [
+      {
+        "wM": 1.87,
+        "hM": 2.21,
+        "bottomM": 0.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.93,
+        "hM": 2.41
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.6,
+      "windowsM": 6.3,
+      "doorsM": 5.4,
+      "routingM": 1,
+      "subtotalM": 14.3,
+      "marginM": 2.9,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": "50.9410865,4.0316689",
+    "streetview": {
+      "panoId": "igCQQrpfFh7JMXlS7F4khA",
+      "heading": 127.2,
+      "fov": 111
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Gelijkvloers lijkt een oude winkelpui: breed laag raam met gordijnen en links een inkomdeur met matglas. Huis staat op elk beeld half buiten kader (80.jpg, 82.jpg, 86.jpg); breedte en deurbreedte samengesteld/geschat."
+  },
+  {
+    "id": "77",
+    "numbers": [
+      "77"
+    ],
+    "side": "odd",
+    "order": 19,
+    "chainageM": -98,
+    "facadeWidthM": 4.51,
+    "grbFacadeWidthM": 4.51,
+    "windows": [
+      {
+        "wM": 2.44,
+        "hM": 1.65,
+        "bottomM": 1.22
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 2.87
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.2,
+      "windowsM": 5.7,
+      "doorsM": 4.2,
+      "routingM": 1,
+      "subtotalM": 12.1,
+      "marginM": 2.4,
+      "neededLitM": 15
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "4bFzxP8Bg3OkiklcQa7i6w",
+      "heading": 307.5,
+      "fov": 60
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Bruine baksteen, witte deur met bovenlicht, breed raam (rolluik deels neer) met stenen vensterbank."
+  },
+  {
+    "id": "80",
+    "numbers": [
+      "80"
+    ],
+    "side": "even",
+    "order": 20,
+    "chainageM": -96.8,
+    "facadeWidthM": 4.73,
+    "grbFacadeWidthM": 4.73,
+    "windows": [
+      {
+        "wM": 1.3,
+        "hM": 2.6,
+        "bottomM": 1.11
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.91,
+        "hM": 3.71
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.5,
+      "windowsM": 6.5,
+      "doorsM": 6.1,
+      "routingM": 1,
+      "subtotalM": 16.1,
+      "marginM": 3.2,
+      "neededLitM": 20
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "4bFzxP8Bg3OkiklcQa7i6w",
+      "heading": 127.5,
+      "fov": 104
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Wit geschilderde (afbladderende) baksteen, witte deur met boogbovenlicht, rolluik dicht. In 2009 te koop: huis is sindsdien mogelijk verbouwd."
+  },
+  {
+    "id": "75",
+    "numbers": [
+      "75"
+    ],
+    "side": "odd",
+    "order": 21,
+    "chainageM": -92.8,
+    "facadeWidthM": 6.31,
+    "grbFacadeWidthM": 6.31,
+    "windows": [
+      {
+        "wM": 3.1,
+        "hM": 1.64,
+        "bottomM": 1.11
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.88,
+        "hM": 2.75
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.3,
+      "windowsM": 6.4,
+      "doorsM": 4.2,
+      "routingM": 1,
+      "subtotalM": 13.9,
+      "marginM": 2.8,
+      "neededLitM": 17
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": "50.9412172,4.0316129",
+    "streetview": {
+      "panoId": "4bFzxP8Bg3OkiklcQa7i6w",
+      "heading": 307.5,
+      "fov": 101
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijze baksteen met natuurstenen plint, houten deur met glas, breed raam met rolluik grotendeels neer."
+  },
+  {
+    "id": "78",
+    "numbers": [
+      "78"
+    ],
+    "side": "even",
+    "order": 22,
+    "chainageM": -92.3,
+    "facadeWidthM": 4.57,
+    "grbFacadeWidthM": 4.57,
+    "windows": [
+      {
+        "wM": 2.13,
+        "hM": 2,
+        "bottomM": 1
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.94,
+        "hM": 3
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.5,
+      "windowsM": 6.1,
+      "doorsM": 4.9,
+      "routingM": 1,
+      "subtotalM": 13.6,
+      "marginM": 2.7,
+      "neededLitM": 17
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "4bFzxP8Bg3OkiklcQa7i6w",
+      "heading": 127.5,
+      "fov": 86
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Bruine baksteen, houten deur met ruitjesglas in stenen omlijsting, 1 raam (rolluik half neer). Maten van 78.jpg en 80.jpg."
+  },
+  {
+    "id": "76",
+    "numbers": [
+      "76"
+    ],
+    "side": "even",
+    "order": 23,
+    "chainageM": -87.9,
+    "facadeWidthM": 4.59,
+    "grbFacadeWidthM": 4.59,
+    "windows": [
+      {
+        "wM": 2.12,
+        "hM": 1.53,
+        "bottomM": 1.12
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.88,
+        "hM": 2.65
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.6,
+      "windowsM": 5.2,
+      "doorsM": 3.9,
+      "routingM": 1,
+      "subtotalM": 11.7,
+      "marginM": 2.3,
+      "neededLitM": 15
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "4bFzxP8Bg3OkiklcQa7i6w",
+      "heading": 127.5,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rolluik dicht. Deur valt links buiten het loodrechte beeld (te zien op 76-links en 74.jpg); deurmaat overgenomen van de buren 74/78. Breedte geschat uit 74.jpg en 76.jpg."
+  },
+  {
+    "id": "73",
+    "numbers": [
+      "73"
+    ],
+    "side": "odd",
+    "order": 24,
+    "chainageM": -87,
+    "facadeWidthM": 5.78,
+    "grbFacadeWidthM": 5.78,
+    "windows": [
+      {
+        "wM": 1.85,
+        "hM": 2.6,
+        "bottomM": 1.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.8
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.1,
+      "windowsM": 7.1,
+      "doorsM": 6,
+      "routingM": 1,
+      "subtotalM": 17.2,
+      "marginM": 3.4,
+      "neededLitM": 21
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": "50.9412607,4.0316644",
+    "streetview": {
+      "panoId": "bpoRxMWkvunE7V95oYN3Lw",
+      "heading": 307.5,
+      "fov": 113
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Baksteen met natuurstenen omlijstingen en hoge stenen plint met kelderraampje; raam staat hoog boven de stoep. Deur boven treden, onder een luifel, links deels achter een pilaster: breedte geschat, hoogte vanaf de dorpel; bovenlicht boven de luifel niet meegeteld. GRB-breedte 5,8 m, zichtbaar ca. 4,4 m (bevestigd op 75.jpg). Schaal herrekend: gele lijn lag 34 px te hoog. Nagekeken 2026-12-04: raam onderkant ca. 1,2 m (was 2,0 m te hoog geschat), maten herschaald op gevelbreedte."
+  },
+  {
+    "id": "74",
+    "numbers": [
+      "74"
+    ],
+    "side": "even",
+    "order": 25,
+    "chainageM": -83.5,
+    "facadeWidthM": 4.74,
+    "grbFacadeWidthM": 4.74,
+    "windows": [
+      {
+        "wM": 2.21,
+        "hM": 1.37,
+        "bottomM": 1
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.77,
+        "hM": 2.37
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.8,
+      "windowsM": 5,
+      "doorsM": 3.5,
+      "routingM": 1,
+      "subtotalM": 11.2,
+      "marginM": 2.2,
+      "neededLitM": 14
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "bpoRxMWkvunE7V95oYN3Lw",
+      "heading": 127.5,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rechterhuis van een rode tweeling (72-74): witte deur met bovenlicht, breed raam met rolluik half neer. Nummer bepaald via de volgorde 70-72-74-76-78-80 (op 74-rechts zichtbaar); GRB-lijnen 2 m verschoven."
+  },
+  {
+    "id": "72",
+    "numbers": [
+      "72"
+    ],
+    "side": "even",
+    "order": 26,
+    "chainageM": -78.7,
+    "facadeWidthM": 5.21,
+    "grbFacadeWidthM": 5.21,
+    "windows": [
+      {
+        "wM": 2.21,
+        "hM": 2.21,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.3,
+        "hM": 3.51
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.7,
+      "windowsM": 6.6,
+      "doorsM": 5.7,
+      "routingM": 1,
+      "subtotalM": 15.1,
+      "marginM": 3,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "bpoRxMWkvunE7V95oYN3Lw",
+      "heading": 127.5,
+      "fov": 108
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Linkerhuis van een rode tweeling (72-74): donkere deur met sierglas, 1 raam met gordijnen. Witte aanhangwagen bedekt de onderkant van de deur. Nummer bepaald via de volgorde."
+  },
+  {
+    "id": "69-71",
+    "numbers": [
+      "69",
+      "71"
+    ],
+    "side": "odd",
+    "order": 27,
+    "chainageM": -76.7,
+    "facadeWidthM": 15.82,
+    "grbFacadeWidthM": 15.82,
+    "windows": [
+      {
+        "wM": 3.8,
+        "hM": 2.1,
+        "bottomM": 0.55
+      },
+      {
+        "wM": 2.9,
+        "hM": 2.05,
+        "bottomM": 0.6
+      },
+      {
+        "wM": 2.9,
+        "hM": 2.05,
+        "bottomM": 0.6
+      }
+    ],
+    "doors": [
+      {
+        "type": "garage",
+        "wM": 3.2,
+        "hM": 2.6
+      },
+      {
+        "type": "deur",
+        "wM": 1,
+        "hM": 2.65
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur",
+      "raam",
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "appartementsgebouw",
+    "estimate": {
+      "sillM": 2,
+      "windowsM": 22,
+      "doorsM": 12.5,
+      "routingM": 2.5,
+      "subtotalM": 39,
+      "marginM": 7.8,
+      "neededLitM": 47
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": "50.9413492,4.0317693",
+    "streetview": {
+      "panoId": "bpoRxMWkvunE7V95oYN3Lw",
+      "heading": 307.5,
+      "fov": 114
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Appartementsgebouw met grote ramen op het gelijkvloers en in het midden een rolluik tot op de grond (garage of winkel). Ca. 11,6 m zichtbaar; de rest (ca. 4 m) valt rechts buiten beeld en er is geen schuin beeld: het derde raam en de inkomdeur zijn geschat. Breedte = GRB."
+  },
+  {
+    "id": "70",
+    "numbers": [
+      "70"
+    ],
+    "side": "even",
+    "order": 28,
+    "chainageM": -73.8,
+    "facadeWidthM": 4.96,
+    "grbFacadeWidthM": 4.96,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.96,
+        "hM": 3.16
+      },
+      {
+        "type": "garage",
+        "wM": 2.09,
+        "hM": 3.16
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.9,
+      "windowsM": 0,
+      "doorsM": 12.5,
+      "routingM": 1,
+      "subtotalM": 15.4,
+      "marginM": 3.1,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "bpoRxMWkvunE7V95oYN3Lw",
+      "heading": 127.5,
+      "fov": 107
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Beige baksteen. Witte aanhangwagen bedekt de onderste helft van het gelijkvloers op alle beelden. Blauwgroen paneel rechts geïnterpreteerd als smalle garagepoort, kan ook een raam met dicht rolluik zijn; maaiveld geschat."
+  },
+  {
+    "id": "68",
+    "numbers": [
+      "68"
+    ],
+    "side": "even",
+    "order": 29,
+    "chainageM": -69.1,
+    "facadeWidthM": 4.85,
+    "grbFacadeWidthM": 4.85,
+    "windows": [
+      {
+        "wM": 1.48,
+        "hM": 2.32,
+        "bottomM": 1.19
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.79,
+        "hM": 3.51
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 6.1,
+      "doorsM": 5.4,
+      "routingM": 1,
+      "subtotalM": 15.1,
+      "marginM": 3,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "bpoRxMWkvunE7V95oYN3Lw",
+      "heading": 127.5,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Grijze stenen gevel met blauwe deur boven treden (hoogte vanaf de dorpel) en 1 raam met dicht rolluik. Linkergrens buiten het loodrechte beeld, breedte geschat; 68-links bevestigt 1 deur + 1 raam."
+  },
+  {
+    "id": "66",
+    "numbers": [
+      "66"
+    ],
+    "side": "even",
+    "order": 30,
+    "chainageM": -64.4,
+    "facadeWidthM": 5.16,
+    "grbFacadeWidthM": 5.16,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.89,
+        "hM": 2.64
+      },
+      {
+        "type": "garage",
+        "wM": 2.27,
+        "hM": 2.64
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "deur"
+    ],
+    "buildingKind": "appartementsgebouw",
+    "estimate": {
+      "sillM": 2,
+      "windowsM": 0,
+      "doorsM": 10.5,
+      "routingM": 1,
+      "subtotalM": 13.5,
+      "marginM": 2.7,
+      "neededLitM": 17
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "S6v8jiegjGHMOMzYXTLe0w",
+      "heading": 127.5,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Appartementsgebouw in bruine baksteen met balkons; gelijkvloers enkel inkomdeur (met brievenbussen) en witte garagepoort in natuursteenbekleding, geen vensterbank. Huis bepaald via nummervolgorde (GRB-lijnen 1-2 m verschoven)."
+  },
+  {
+    "id": "64",
+    "numbers": [
+      "64"
+    ],
+    "side": "even",
+    "order": 31,
+    "chainageM": -59.6,
+    "facadeWidthM": 4.82,
+    "grbFacadeWidthM": 4.82,
+    "windows": [
+      {
+        "wM": 1.38,
+        "hM": 2.35,
+        "bottomM": 1.41
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.79,
+        "hM": 3.76
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.7,
+      "windowsM": 6.1,
+      "doorsM": 5.5,
+      "routingM": 1,
+      "subtotalM": 15.2,
+      "marginM": 3,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "S6v8jiegjGHMOMzYXTLe0w",
+      "heading": 127.5,
+      "fov": 93
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Lichtgrijze bepleisterde gevel, witte deur met bovenlicht boven een hoge trede (hoogte vanaf de dorpel), 1 raam. Auto op de voorgrond bedekt alleen de stoep."
+  },
+  {
+    "id": "67",
+    "numbers": [
+      "67"
+    ],
+    "side": "odd",
+    "order": 32,
+    "chainageM": -55.9,
+    "facadeWidthM": 5.58,
+    "grbFacadeWidthM": 5.58,
+    "windows": [
+      {
+        "wM": 1.1,
+        "hM": 2.59,
+        "bottomM": 1.3
+      },
+      {
+        "wM": 1.1,
+        "hM": 2.59,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "anders",
+    "estimate": {
+      "sillM": 3.4,
+      "windowsM": 12.6,
+      "doorsM": 0,
+      "routingM": 1,
+      "subtotalM": 16.9,
+      "marginM": 3.4,
+      "neededLitM": 21
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "ly1cBAewEl_9nkwvj1lJbA",
+      "heading": 307.5,
+      "fov": 89
+    },
+    "confidence": "medium",
+    "needsCheck": true,
+    "notes": "Kantoor Unizo, huisnummer 67 zichtbaar op gevel. Linkerdeel (ca. 1 m) valt buiten beeld; geen deur te zien, mogelijk links buiten beeld. Breedte = GRB. Schaal van dit panorama (ly1c) te klein: maaiveld ligt op y485 i.p.v. 415 en buurgevel 65 is 285 px breed voor 5,5 m; gerekend met ca. 52 px/m i.p.v. 37,9."
+  },
+  {
+    "id": "62",
+    "numbers": [
+      "62"
+    ],
+    "side": "even",
+    "order": 33,
+    "chainageM": -55.6,
+    "facadeWidthM": 5.5,
+    "grbFacadeWidthM": 3.41,
+    "windows": [
+      {
+        "wM": 1.35,
+        "hM": 2.2,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.5
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.4,
+      "windowsM": 5.8,
+      "doorsM": 5.2,
+      "routingM": 1,
+      "subtotalM": 15.3,
+      "marginM": 3.1,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "S6v8jiegjGHMOMzYXTLe0w",
+      "heading": 127.5,
+      "fov": 117
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Tweede huis na hoekhuis 58 (deur links, raam rechts); toewijzing volgens overlays op 62.jpg en 66.jpg. Gemeten op 60.jpg: schaal van panorama ly1c veel te groot (gevels staan ca. 8 m ver, niet 3,3 m), gerekend met ca. 26 px/m i.p.v. 56 (GRB 60+62 = 10,3 m over 272 px). Op 62.jpg zelfde probleem. Nagekeken 2026-12-04: spiegelhuis van 60, op het beeld 5,5 m."
+  },
+  {
+    "id": "60",
+    "numbers": [
+      "60"
+    ],
+    "side": "even",
+    "order": 34,
+    "chainageM": -50.7,
+    "facadeWidthM": 4.8,
+    "grbFacadeWidthM": 6.93,
+    "windows": [
+      {
+        "wM": 1.35,
+        "hM": 2.2,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 3.5
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 5.8,
+      "doorsM": 5.2,
+      "routingM": 1,
+      "subtotalM": 14.6,
+      "marginM": 2.9,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "ly1cBAewEl_9nkwvj1lJbA",
+      "heading": 127.5,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Eerste huis na hoekhuis 58, spiegelbeeld van 62 (deur links, raam rechts), bevestigd op 60-links en 60-rechts. Schaal gecorrigeerd naar ca. 26 px/m (zie 62); GRB geeft 6,9 m maar de zichtbare scheiding (regenpijp) ligt smaller. Nagekeken 2026-12-04: spiegelhuis van 62, kadaster verdeelt 10,3 m ongelijk; op het beeld 4,8 m."
+  },
+  {
+    "id": "65",
+    "numbers": [
+      "65"
+    ],
+    "side": "odd",
+    "order": 35,
+    "chainageM": -50.6,
+    "facadeWidthM": 5.48,
+    "grbFacadeWidthM": 5.48,
+    "windows": [
+      {
+        "wM": 0.9,
+        "hM": 2.09,
+        "bottomM": 1.59
+      },
+      {
+        "wM": 0.9,
+        "hM": 2.09,
+        "bottomM": 1.59
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.15,
+        "hM": 3.68
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.5,
+      "windowsM": 10.2,
+      "doorsM": 5.3,
+      "routingM": 1.5,
+      "subtotalM": 19.5,
+      "marginM": 3.9,
+      "neededLitM": 24
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "ly1cBAewEl_9nkwvj1lJbA",
+      "heading": 307.5,
+      "fov": 52
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Grijze stenen gevel, verhoogd gelijkvloers met kelderraampje (niet meegeteld). Deur in portiek met trap; deurmaat = buitenomlijsting tot stoep (deur zelf ca. 0,85 x 2,4 m). Schaal gecorrigeerd zoals bij 67 (ca. 52 px/m op 67.jpg, 105 px/m op 65.jpg)."
+  },
+  {
+    "id": "63",
+    "numbers": [
+      "63"
+    ],
+    "side": "odd",
+    "order": 36,
+    "chainageM": -45.3,
+    "facadeWidthM": 5.54,
+    "grbFacadeWidthM": 5.54,
+    "windows": [
+      {
+        "wM": 1.58,
+        "hM": 2.43,
+        "bottomM": 1.58
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.95,
+        "hM": 4.01
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3,
+      "windowsM": 6.4,
+      "doorsM": 5.8,
+      "routingM": 1,
+      "subtotalM": 16.3,
+      "marginM": 3.3,
+      "neededLitM": 20
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "WOv_FtLZ2BrX_Riy6HRfew",
+      "heading": 307.5,
+      "fov": 83
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Witte gevel, blauwe deur met bovenlicht en trapje. Linkergrens net buiten beeld, breedte afgeleid via 67.jpg. Schaal panorama WOv te klein (maaiveld y490 i.p.v. 422, gevel 59-61 287 px voor 5,3 m): gerekend met ca. 54 px/m i.p.v. 40,8."
+  },
+  {
+    "id": "58",
+    "numbers": [
+      "58"
+    ],
+    "side": "even",
+    "order": 37,
+    "chainageM": -41.8,
+    "facadeWidthM": 11.73,
+    "grbFacadeWidthM": 11.73,
+    "windows": [
+      {
+        "wM": 1.04,
+        "hM": 2.6,
+        "bottomM": 1.19
+      },
+      {
+        "wM": 2.49,
+        "hM": 2.6,
+        "bottomM": 1.19
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.4,
+        "hM": 3.79
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 6.8,
+      "windowsM": 13.9,
+      "doorsM": 6.6,
+      "routingM": 1.5,
+      "subtotalM": 28.8,
+      "marginM": 5.8,
+      "neededLitM": 35
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "ly1cBAewEl_9nkwvj1lJbA",
+      "heading": 127.5,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Wit hoekhuis met erker; voordeur in het midden met trap, smal raam links, breed drieledig raam rechts. Zijgevel in de zijstraat niet meegeteld. Gemeten op 58-2.jpg; schaal daar te groot (maaiveld y405 i.p.v. 478), gerekend met ca. 32 px/m i.p.v. 63."
+  },
+  {
+    "id": "59-61",
+    "numbers": [
+      "59",
+      "61"
+    ],
+    "side": "odd",
+    "order": 38,
+    "chainageM": -40.1,
+    "facadeWidthM": 5.34,
+    "grbFacadeWidthM": 5.34,
+    "windows": [
+      {
+        "wM": 2.07,
+        "hM": 2.32,
+        "bottomM": 1.16
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.91,
+        "hM": 3.48
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.4,
+      "windowsM": 6.7,
+      "doorsM": 5.6,
+      "routingM": 1,
+      "subtotalM": 15.6,
+      "marginM": 3.1,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-07",
+    "photoLocation": "50.9416235,4.0320964",
+    "streetview": {
+      "panoId": "WOv_FtLZ2BrX_Riy6HRfew",
+      "heading": 307.5,
+      "fov": 54
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Bakstenen gevel, een breed raam en groene deur met bovenlicht; lijkt een woning ondanks twee nummers. Gemeten op 63.jpg met gecorrigeerde schaal ca. 54 px/m (zie 63); op 59-61.jpg valt de deur buiten beeld."
+  },
+  {
+    "id": "56",
+    "numbers": [
+      "56"
+    ],
+    "side": "even",
+    "order": 39,
+    "chainageM": -19.7,
+    "facadeWidthM": 5.13,
+    "grbFacadeWidthM": 5.13,
+    "windows": [
+      {
+        "wM": 2.26,
+        "hM": 2.15,
+        "bottomM": 0.41
+      },
+      {
+        "wM": 1.23,
+        "hM": 2.05,
+        "bottomM": 0.41
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.03,
+        "hM": 2.56
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 0.6,
+      "windowsM": 11.9,
+      "doorsM": 5.3,
+      "routingM": 1.5,
+      "subtotalM": 19.3,
+      "marginM": 3.9,
+      "neededLitM": 24
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-08",
+    "photoLocation": "50.9416515,4.0323729",
+    "streetview": {
+      "panoId": "ZZLl14_b1sH4t-XLRdSAng",
+      "heading": 149.3,
+      "fov": 120
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Hoekgebouw met kruidenierswinkel Memnun, gevel valt buiten het loodrechte beeld; alleen schuin gezien. Winkelpui (deur + etalage) lijkt op de hoek/zijstraat te liggen, langs de Dirk Martensstraat een smallere gevel met een glazen pui. Alle maten geschat, breedte = GRB."
+  },
+  {
+    "id": "54",
+    "numbers": [
+      "54"
+    ],
+    "side": "even",
+    "order": 40,
+    "chainageM": -14.5,
+    "facadeWidthM": 5.38,
+    "grbFacadeWidthM": 5.38,
+    "windows": [
+      {
+        "wM": 0.93,
+        "hM": 2.35,
+        "bottomM": 0.68
+      },
+      {
+        "wM": 0.93,
+        "hM": 2.35,
+        "bottomM": 0.68
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.83,
+        "hM": 3.03
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.7,
+      "windowsM": 11.3,
+      "doorsM": 5.5,
+      "routingM": 1.5,
+      "subtotalM": 21,
+      "marginM": 4.2,
+      "neededLitM": 26
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "X9CgWW8iR0G8923qOqJo4w",
+      "heading": 149.3,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rode baksteen met witte banden, deur links en twee ramen. Gemeten op 52.jpg; schaal panorama X9Cg te groot (maaiveld y440 i.p.v. 517), gerekend met ca. 50 px/m i.p.v. 78,9 (GRB 52 en 54 elk ca. 275 px voor 5,4 m)."
+  },
+  {
+    "id": "57",
+    "numbers": [
+      "57"
+    ],
+    "side": "odd",
+    "order": 41,
+    "chainageM": -13.2,
+    "facadeWidthM": 6.02,
+    "grbFacadeWidthM": 6.02,
+    "windows": [
+      {
+        "wM": 1,
+        "hM": 1.51,
+        "bottomM": 1
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1,
+        "hM": 2.51
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 4,
+      "windowsM": 4,
+      "doorsM": 4,
+      "routingM": 1,
+      "subtotalM": 13.1,
+      "marginM": 2.6,
+      "neededLitM": 16
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "X9CgWW8iR0G8923qOqJo4w",
+      "heading": 335.4,
+      "fov": 93
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Gevel volledig vervaagd (privacy-blur van Google) op 57.jpg en 55.jpg. Op 63.jpg is enkel de linkerrand te zien: grijze stenen benedenverdieping met een raam met rolluik. Aantal ramen en deur geschat, breedte = GRB. Nagekeken 2026-12-04: raam met rolluik ca. 1,0 x 1,5 m (niet geblurd op het adresbeeld). Toewijzing nog twijfelachtig (zijstraat rechts)."
+  },
+  {
+    "id": "52",
+    "numbers": [
+      "52"
+    ],
+    "side": "even",
+    "order": 42,
+    "chainageM": -9.2,
+    "facadeWidthM": 5.45,
+    "grbFacadeWidthM": 5.45,
+    "windows": [
+      {
+        "wM": 1.54,
+        "hM": 2.48,
+        "bottomM": 0.69
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.89,
+        "hM": 3.17
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3,
+      "windowsM": 6.5,
+      "doorsM": 5.9,
+      "routingM": 1,
+      "subtotalM": 16.4,
+      "marginM": 3.3,
+      "neededLitM": 20
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": "50.9416977,4.0325304",
+    "streetview": {
+      "panoId": "X9CgWW8iR0G8923qOqJo4w",
+      "heading": 155.4,
+      "fov": 115
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Witte gevel, deur met bovenlicht links, een raam met rolluik half neer (rolluikdeel meegeteld). Schaal gecorrigeerd naar ca. 50 px/m (zie 54)."
+  },
+  {
+    "id": "55",
+    "numbers": [
+      "55"
+    ],
+    "side": "odd",
+    "order": 43,
+    "chainageM": -7.4,
+    "facadeWidthM": 5.97,
+    "grbFacadeWidthM": 5.97,
+    "windows": [
+      {
+        "wM": 1.09,
+        "hM": 1.74,
+        "bottomM": 1.19
+      },
+      {
+        "wM": 1.09,
+        "hM": 1.74,
+        "bottomM": 1.19
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1,
+        "hM": 2.93
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.8,
+      "windowsM": 9.1,
+      "doorsM": 4.5,
+      "routingM": 1.5,
+      "subtotalM": 17.9,
+      "marginM": 3.6,
+      "neededLitM": 22
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "X9CgWW8iR0G8923qOqJo4w",
+      "heading": 335.4,
+      "fov": 45
+    },
+    "confidence": "medium",
+    "needsCheck": true,
+    "notes": "Rode baksteen met erker op de verdieping, twee boogramen gelijkvloers. Linkertravee zit in de privacy-blur; daar zit vermoedelijk de deur (maat geschat). Breedte = GRB, klopt met 3 traveeen."
+  },
+  {
+    "id": "50",
+    "numbers": [
+      "50"
+    ],
+    "side": "even",
+    "order": 44,
+    "chainageM": -4.1,
+    "facadeWidthM": 5.07,
+    "grbFacadeWidthM": 5.07,
+    "windows": [
+      {
+        "wM": 1.47,
+        "hM": 2.33,
+        "bottomM": 0.81
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.91,
+        "hM": 3.14
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.7,
+      "windowsM": 6.1,
+      "doorsM": 5.6,
+      "routingM": 1,
+      "subtotalM": 15.4,
+      "marginM": 3.1,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "6o-uOles-uWem2L8QnAxSA",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rode baksteen, rode deur met bovenlicht links, een raam met rolluikkast. Schaal licht gecorrigeerd (maaiveld y445 i.p.v. 466, GRB-breedte 5,1 m over 245 px): ca. 49 px/m i.p.v. 58,6."
+  },
+  {
+    "id": "53",
+    "numbers": [
+      "53"
+    ],
+    "side": "odd",
+    "order": 45,
+    "chainageM": -1.1,
+    "facadeWidthM": 6.82,
+    "grbFacadeWidthM": 6.82,
+    "windows": [
+      {
+        "wM": 1.04,
+        "hM": 2.37,
+        "bottomM": 2.17
+      },
+      {
+        "wM": 1.04,
+        "hM": 2.37,
+        "bottomM": 2.17
+      }
+    ],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 2.03,
+        "hM": 4.45
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.7,
+      "windowsM": 11.6,
+      "doorsM": 6.6,
+      "routingM": 1.5,
+      "subtotalM": 22.4,
+      "marginM": 4.5,
+      "neededLitM": 27
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "6o-uOles-uWem2L8QnAxSA",
+      "heading": 335.4,
+      "fov": 92
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte gevel met bruine dubbele poort met bovenlicht links, twee ramen op verhoogd gelijkvloers (keldervensters in plint niet meegeteld). Gemeten op 53.jpg, maaiveld klopt."
+  },
+  {
+    "id": "48",
+    "numbers": [
+      "48"
+    ],
+    "side": "even",
+    "order": 46,
+    "chainageM": 1.4,
+    "facadeWidthM": 6,
+    "grbFacadeWidthM": 6,
+    "windows": [
+      {
+        "wM": 1.03,
+        "hM": 2.43,
+        "bottomM": 0.88
+      },
+      {
+        "wM": 1.03,
+        "hM": 2.43,
+        "bottomM": 0.88
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.98,
+        "hM": 3.31
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3,
+      "windowsM": 11.8,
+      "doorsM": 5.8,
+      "routingM": 1.5,
+      "subtotalM": 22.1,
+      "marginM": 4.4,
+      "neededLitM": 27
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "6o-uOles-uWem2L8QnAxSA",
+      "heading": 155.4,
+      "fov": 104
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Grijze crepi/granito gevel, deur links, twee witte ramen met boogje. Schaal gecorrigeerd naar ca. 67 px/m i.p.v. 79,9 (maaiveld y495 i.p.v. 520, GRB 6,0 m)."
+  },
+  {
+    "id": "51",
+    "numbers": [
+      "51"
+    ],
+    "side": "odd",
+    "order": 47,
+    "chainageM": 4.9,
+    "facadeWidthM": 5.45,
+    "grbFacadeWidthM": 5.45,
+    "windows": [
+      {
+        "wM": 1.6,
+        "hM": 2.46,
+        "bottomM": 1.39
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.07,
+        "hM": 3.85
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.8,
+      "windowsM": 6.5,
+      "doorsM": 6,
+      "routingM": 1,
+      "subtotalM": 16.3,
+      "marginM": 3.3,
+      "neededLitM": 20
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "6o-uOles-uWem2L8QnAxSA",
+      "heading": 335.4,
+      "fov": 60
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijze gevel, houten deur met bovenlicht links, een raam rechts. Gemeten op 51.jpg, bevestigd op 53.jpg."
+  },
+  {
+    "id": "46",
+    "numbers": [
+      "46"
+    ],
+    "side": "even",
+    "order": 48,
+    "chainageM": 7.7,
+    "facadeWidthM": 6.96,
+    "grbFacadeWidthM": 6.96,
+    "windows": [
+      {
+        "wM": 2.02,
+        "hM": 2.72,
+        "bottomM": 1.31
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.16,
+        "hM": 4.03
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.8,
+      "windowsM": 7.5,
+      "doorsM": 6.6,
+      "routingM": 1,
+      "subtotalM": 18.8,
+      "marginM": 3.8,
+      "neededLitM": 23
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "QhlRlJTyIqLPUj39Q1E1Hg",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Huisnummer 46 zichtbaar naast de witte deur met bovenlicht; breed raam onder balkon, rolluik deels neer (meegeteld). Schaal gecorrigeerd naar ca. 48,5 px/m i.p.v. 58 (maaiveld y442 i.p.v. 465, GRB 6,96 m over 335 px)."
+  },
+  {
+    "id": "49",
+    "numbers": [
+      "49"
+    ],
+    "side": "odd",
+    "order": 49,
+    "chainageM": 10.4,
+    "facadeWidthM": 5.82,
+    "grbFacadeWidthM": 5.82,
+    "windows": [
+      {
+        "wM": 1.1,
+        "hM": 2.46,
+        "bottomM": 1.2
+      },
+      {
+        "wM": 1.1,
+        "hM": 2.46,
+        "bottomM": 1.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.9,
+        "hM": 3.66
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.7,
+      "windowsM": 12,
+      "doorsM": 5.8,
+      "routingM": 1.5,
+      "subtotalM": 22.1,
+      "marginM": 4.4,
+      "neededLitM": 27
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "QhlRlJTyIqLPUj39Q1E1Hg",
+      "heading": 335.4,
+      "fov": 80
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Gele baksteen, drie gelijke boogtraveeen: deur met bovenlicht links, twee ramen."
+  },
+  {
+    "id": "44",
+    "numbers": [
+      "44"
+    ],
+    "side": "even",
+    "order": 50,
+    "chainageM": 13.6,
+    "facadeWidthM": 5.07,
+    "grbFacadeWidthM": 5.07,
+    "windows": [
+      {
+        "wM": 0.88,
+        "hM": 2.54,
+        "bottomM": 2.49
+      },
+      {
+        "wM": 0.88,
+        "hM": 2.54,
+        "bottomM": 2.49
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.3,
+        "hM": 5.03
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2,
+      "windowsM": 11.9,
+      "doorsM": 6.4,
+      "routingM": 1.5,
+      "subtotalM": 21.8,
+      "marginM": 4.4,
+      "neededLitM": 27
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": "50.9417871,4.0328299",
+    "streetview": {
+      "panoId": "QhlRlJTyIqLPUj39Q1E1Hg",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": true,
+    "notes": "Witte gevel met hoog verhoogd gelijkvloers: smalle rondboogdeur met hoog glazen bovenlicht, twee rondboogramen; twee keldervensters in de plint niet meegeteld. Schaal gecorrigeerd naar ca. 48,5 px/m (zie 46). Nagekeken 2026-12-04: deur (met trap) tot ongeveer raamhoogte, niet hoger. Verhoogd gelijkvloers met trap: ramen- en deurhoogte ter plaatse nakijken."
+  },
+  {
+    "id": "47",
+    "numbers": [
+      "47"
+    ],
+    "side": "odd",
+    "order": 51,
+    "chainageM": 16.4,
+    "facadeWidthM": 6.46,
+    "grbFacadeWidthM": 6.46,
+    "windows": [
+      {
+        "wM": 1.76,
+        "hM": 2.45,
+        "bottomM": 1.42
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.22,
+        "hM": 3.87
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.5,
+      "windowsM": 6.7,
+      "doorsM": 6.1,
+      "routingM": 1,
+      "subtotalM": 17.3,
+      "marginM": 3.5,
+      "neededLitM": 21
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "QhlRlJTyIqLPUj39Q1E1Hg",
+      "heading": 335.4,
+      "fov": 77
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rode baksteen met witte banden, hoge rondboogdeur links, breed raam onder erker rechts."
+  },
+  {
+    "id": "42-42A",
+    "numbers": [
+      "42",
+      "42A"
+    ],
+    "side": "even",
+    "order": 52,
+    "chainageM": 20.3,
+    "facadeWidthM": 8.43,
+    "grbFacadeWidthM": 8.43,
+    "windows": [
+      {
+        "wM": 3.01,
+        "hM": 2.01,
+        "bottomM": 0.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "garage",
+        "wM": 2.81,
+        "hM": 2.91
+      },
+      {
+        "type": "deur",
+        "wM": 1,
+        "hM": 2.21
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 1.6,
+      "windowsM": 7,
+      "doorsM": 13.3,
+      "routingM": 1.5,
+      "subtotalM": 23.4,
+      "marginM": 4.7,
+      "neededLitM": 29
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "X-lD04XvSA_XlFjODY0nDQ",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Twee delen: links een garagepoort (smeedijzeren hek), rechts winkel 'klein duimpje' met donkere granieten pui en glas; rechterrand buiten beeld, breedte = GRB. Etalage en winkeldeur geschat. Rondboogramen boven de winkel (2) en ramen achter het balkon boven de garage (2) als verdieping beschouwd en niet meegeteld; mogelijk bel-etage zoals bij 44. Schaal ca. 50 px/m i.p.v. 56,3 (maaiveld y440 i.p.v. 461)."
+  },
+  {
+    "id": "45",
+    "numbers": [
+      "45"
+    ],
+    "side": "odd",
+    "order": 53,
+    "chainageM": 22.2,
+    "facadeWidthM": 5.32,
+    "grbFacadeWidthM": 5.32,
+    "windows": [
+      {
+        "wM": 1.13,
+        "hM": 2.56,
+        "bottomM": 1.53
+      },
+      {
+        "wM": 1.13,
+        "hM": 2.56,
+        "bottomM": 1.53
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.18,
+        "hM": 4.09
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.9,
+      "windowsM": 12.5,
+      "doorsM": 6.3,
+      "routingM": 1.5,
+      "subtotalM": 22.2,
+      "marginM": 4.4,
+      "neededLitM": 27
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "X-lD04XvSA_XlFjODY0nDQ",
+      "heading": 335.4,
+      "fov": 80
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijze stenen gevel, deur in portiek links (maat = buitenopening met bovenlicht), twee ramen met rolluik dicht."
+  },
+  {
+    "id": "43",
+    "numbers": [
+      "43"
+    ],
+    "side": "odd",
+    "order": 54,
+    "chainageM": 27.8,
+    "facadeWidthM": 6.15,
+    "grbFacadeWidthM": 6.15,
+    "windows": [
+      {
+        "wM": 1.12,
+        "hM": 2.91,
+        "bottomM": 1.51
+      },
+      {
+        "wM": 1.12,
+        "hM": 2.91,
+        "bottomM": 1.51
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.06,
+        "hM": 4.42
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.9,
+      "windowsM": 13.9,
+      "doorsM": 6.9,
+      "routingM": 1.5,
+      "subtotalM": 25.1,
+      "marginM": 5,
+      "neededLitM": 31
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": "50.9419281,4.0329169",
+    "streetview": {
+      "panoId": "X-lD04XvSA_XlFjODY0nDQ",
+      "heading": 335.4,
+      "fov": 71
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Deur links, twee ramen onder de blauwe erker, rolluiken dicht. Grens met 45 aan de stenen pilaster naast de donkere deur."
+  },
+  {
+    "id": "40",
+    "numbers": [
+      "40"
+    ],
+    "side": "even",
+    "order": 55,
+    "chainageM": 27.9,
+    "facadeWidthM": 7.15,
+    "grbFacadeWidthM": 7.15,
+    "windows": [
+      {
+        "wM": 2.15,
+        "hM": 2.5,
+        "bottomM": 2.5
+      },
+      {
+        "wM": 2.45,
+        "hM": 1.33,
+        "bottomM": 0.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 2.4,
+        "hM": 5
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 0.2,
+      "windowsM": 12.3,
+      "doorsM": 12,
+      "routingM": 1.5,
+      "subtotalM": 25.9,
+      "marginM": 5.2,
+      "neededLitM": 32
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": "50.9418364,4.0329983",
+    "streetview": {
+      "panoId": "X-lD04XvSA_XlFjODY0nDQ",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": true,
+    "notes": "Neogotische gevel in breuksteen: brede rondboog dubbele deur links (op 40-2.jpg), neogotisch raam op bel-etage en een groot rondboogvenster in de plint (souterrain, toch meegeteld omdat het groot is). Gevel staat over twee beelden verdeeld; breedte geschat. Schaal ca. 48 px/m i.p.v. 56 (maaiveld y440 i.p.v. 461). Nagekeken 2026-12-04: souterrain + bel-etage, ter plaatse nakijken."
+  },
+  {
+    "id": "41",
+    "numbers": [
+      "41"
+    ],
+    "side": "odd",
+    "order": 56,
+    "chainageM": 33.9,
+    "facadeWidthM": 6.1,
+    "grbFacadeWidthM": 6.1,
+    "windows": [
+      {
+        "wM": 1.86,
+        "hM": 2.6,
+        "bottomM": 1.43
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.17,
+        "hM": 4.03
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.1,
+      "windowsM": 7.1,
+      "doorsM": 6.4,
+      "routingM": 1,
+      "subtotalM": 17.5,
+      "marginM": 3.5,
+      "neededLitM": 21
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "RGZy21p0EbcJaMiY1kM8mQ",
+      "heading": 335.4,
+      "fov": 68
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Beige gevel, deur in portiek met trapje links, een breed raam met rolluik half neer."
+  },
+  {
+    "id": "38",
+    "numbers": [
+      "38"
+    ],
+    "side": "even",
+    "order": 57,
+    "chainageM": 36.7,
+    "facadeWidthM": 10.91,
+    "grbFacadeWidthM": 10.91,
+    "windows": [
+      {
+        "wM": 2.08,
+        "hM": 2.55,
+        "bottomM": 1.09
+      },
+      {
+        "wM": 0.99,
+        "hM": 2.44,
+        "bottomM": 1.35
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.14,
+        "hM": 3.79
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 6.7,
+      "windowsM": 13.1,
+      "doorsM": 6.5,
+      "routingM": 1.5,
+      "subtotalM": 27.8,
+      "marginM": 5.6,
+      "neededLitM": 34
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "RGZy21p0EbcJaMiY1kM8mQ",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Bruine natuursteen, groot rondboograam met sculptuur, kleiner rondboograam en rondboogdeur links. De deur staat alleen op 38-links (en 34-rechts) en is geschat naar het kleine raam. Linkerdeel buiten beeld, breedte tussen zichtbaar en GRB (10,9 m). Schaal ca. 48 px/m i.p.v. 54,6 (maaiveld y440 i.p.v. 457)."
+  },
+  {
+    "id": "39",
+    "numbers": [
+      "39"
+    ],
+    "side": "odd",
+    "order": 58,
+    "chainageM": 40.3,
+    "facadeWidthM": 7.01,
+    "grbFacadeWidthM": 7.01,
+    "windows": [
+      {
+        "wM": 1.49,
+        "hM": 2.87,
+        "bottomM": 1.65
+      },
+      {
+        "wM": 1.49,
+        "hM": 2.87,
+        "bottomM": 1.65
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.65,
+        "hM": 4.52
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.4,
+      "windowsM": 14.5,
+      "doorsM": 7.4,
+      "routingM": 1.5,
+      "subtotalM": 25.7,
+      "marginM": 5.1,
+      "neededLitM": 31
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "RGZy21p0EbcJaMiY1kM8mQ",
+      "heading": 335.4,
+      "fov": 94
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Gele baksteen, brede deur met bovenlicht links en twee ramen, alle drie in witte stenen omlijsting. Keldervensters niet meegeteld."
+  },
+  {
+    "id": "37",
+    "numbers": [
+      "37"
+    ],
+    "side": "odd",
+    "order": 59,
+    "chainageM": 46.4,
+    "facadeWidthM": 5.51,
+    "grbFacadeWidthM": 5.51,
+    "windows": [
+      {
+        "wM": 1.01,
+        "hM": 2.33,
+        "bottomM": 1.42
+      },
+      {
+        "wM": 1.01,
+        "hM": 2.33,
+        "bottomM": 1.42
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.01,
+        "hM": 3.75
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.5,
+      "windowsM": 11.3,
+      "doorsM": 5.7,
+      "routingM": 1.5,
+      "subtotalM": 21,
+      "marginM": 4.2,
+      "neededLitM": 26
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "kXkgRX45OF-D_wgiKCFYAA",
+      "heading": 335.4,
+      "fov": 108
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte gevel, deur links, twee ramen met rolluik grotendeels dicht. Beeld met lage resolutie (28 px/m)."
+  },
+  {
+    "id": "34",
+    "numbers": [
+      "34"
+    ],
+    "side": "even",
+    "order": 60,
+    "chainageM": 47.2,
+    "facadeWidthM": 10.41,
+    "grbFacadeWidthM": 10.41,
+    "windows": [
+      {
+        "wM": 1.2,
+        "hM": 2.8,
+        "bottomM": 0.8
+      },
+      {
+        "wM": 1.2,
+        "hM": 2.8,
+        "bottomM": 0.8
+      },
+      {
+        "wM": 1.2,
+        "hM": 2.8,
+        "bottomM": 0.8
+      }
+    ],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 1.9,
+        "hM": 3.4
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 4.9,
+      "windowsM": 20.4,
+      "doorsM": 7.1,
+      "routingM": 2,
+      "subtotalM": 34.4,
+      "marginM": 6.9,
+      "neededLitM": 42
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "kXkgRX45OF-D_wgiKCFYAA",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "3 ramen: 2 op de foto van de buren (2026), het derde op het schuine Street View-beeld rechts (2009). Poort met bovenlicht. Breedte uit GRB."
+  },
+  {
+    "id": "35",
+    "numbers": [
+      "35"
+    ],
+    "side": "odd",
+    "order": 61,
+    "chainageM": 52.7,
+    "facadeWidthM": 7.16,
+    "grbFacadeWidthM": 7.16,
+    "windows": [
+      {
+        "wM": 2.15,
+        "hM": 1.87,
+        "bottomM": 0.17
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.65,
+        "hM": 2.04
+      },
+      {
+        "type": "deur",
+        "wM": 1.65,
+        "hM": 2.04
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.7,
+      "windowsM": 5.9,
+      "doorsM": 10.8,
+      "routingM": 1.5,
+      "subtotalM": 19.9,
+      "marginM": 4,
+      "neededLitM": 24
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "kXkgRX45OF-D_wgiKCFYAA",
+      "heading": 335.4,
+      "fov": 70
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Sierlijke gevel met twee rode dubbele deuren (links en rechts) en in het midden een laag rondboogvenster met smeedijzeren rooster tot bijna op de stoep (mogelijk souterrain, toch als raam meegeteld)."
+  },
+  {
+    "id": "32",
+    "numbers": [
+      "32"
+    ],
+    "side": "even",
+    "order": 62,
+    "chainageM": 54.9,
+    "facadeWidthM": 5.21,
+    "grbFacadeWidthM": 5.21,
+    "windows": [],
+    "doors": [
+      {
+        "type": "garage",
+        "wM": 2.28,
+        "hM": 2.33
+      },
+      {
+        "type": "deur",
+        "wM": 0.87,
+        "hM": 2.33
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.1,
+      "windowsM": 0,
+      "doorsM": 9.3,
+      "routingM": 1,
+      "subtotalM": 12.3,
+      "marginM": 2.5,
+      "neededLitM": 15
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": "50.9419467,4.0333721",
+    "streetview": {
+      "panoId": "kXkgRX45OF-D_wgiKCFYAA",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Bakstenen huis links naast 34: groene garagepoort en inspringende inkom, geen ramen op het gelijkvloers, geen vensterbank. Linkerrand net buiten beeld."
+  },
+  {
+    "id": "33",
+    "numbers": [
+      "33"
+    ],
+    "side": "odd",
+    "order": 63,
+    "chainageM": 59.5,
+    "facadeWidthM": 6.82,
+    "grbFacadeWidthM": 6.82,
+    "windows": [
+      {
+        "wM": 1.03,
+        "hM": 2.77,
+        "bottomM": 1.74
+      },
+      {
+        "wM": 1.03,
+        "hM": 2.77,
+        "bottomM": 1.74
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.33,
+        "hM": 4.51
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.4,
+      "windowsM": 13.1,
+      "doorsM": 6.9,
+      "routingM": 1.5,
+      "subtotalM": 24.9,
+      "marginM": 5,
+      "neededLitM": 30
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "kXkgRX45OF-D_wgiKCFYAA",
+      "heading": 335.4,
+      "fov": 100
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Gele baksteen met erker op de verdieping, houten deur met bovenlicht en trap links, twee ramen."
+  },
+  {
+    "id": "30",
+    "numbers": [
+      "30"
+    ],
+    "side": "even",
+    "order": 64,
+    "chainageM": 60,
+    "facadeWidthM": 5.36,
+    "grbFacadeWidthM": 5.36,
+    "windows": [
+      {
+        "wM": 1.39,
+        "hM": 2.18,
+        "bottomM": 0.89
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.99,
+        "hM": 3.07
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3,
+      "windowsM": 5.8,
+      "doorsM": 5.4,
+      "routingM": 1,
+      "subtotalM": 15.1,
+      "marginM": 3,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": "50.9419774,4.0334795",
+    "streetview": {
+      "panoId": "kXkgRX45OF-D_wgiKCFYAA",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Gevel valt buiten het loodrechte beeld en is op 32-links volledig vervaagd (privacy-blur); enkel een trapje aan de rechterkant zichtbaar. Ramen en deur geschat, breedte = GRB."
+  },
+  {
+    "id": "28",
+    "numbers": [
+      "28"
+    ],
+    "side": "even",
+    "order": 65,
+    "chainageM": 65.3,
+    "facadeWidthM": 5.35,
+    "grbFacadeWidthM": 5.35,
+    "windows": [
+      {
+        "wM": 2.2,
+        "hM": 2.2,
+        "bottomM": 0.42
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.05,
+        "hM": 2.62
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.1,
+      "windowsM": 6.6,
+      "doorsM": 5.5,
+      "routingM": 1,
+      "subtotalM": 15.2,
+      "marginM": 3,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "vCS30hLXn3mVOU6BztWOtQ",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Beige baksteen tussen grijze nr. 26 en geblurde nr. 30 (volgorde nummers). Beeld uit 2009, mogelijk verbouwd. Schaal gecorrigeerd naar 39 px/m (index 48,1): gevelvoet en GRB-breedte wijzen op grotere afstand."
+  },
+  {
+    "id": "31",
+    "numbers": [
+      "31"
+    ],
+    "side": "odd",
+    "order": 66,
+    "chainageM": 66.1,
+    "facadeWidthM": 6.57,
+    "grbFacadeWidthM": 6.57,
+    "windows": [
+      {
+        "wM": 1.11,
+        "hM": 2.66,
+        "bottomM": 1.55
+      },
+      {
+        "wM": 1.06,
+        "hM": 2.66,
+        "bottomM": 1.55
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.82,
+        "hM": 4.21
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.6,
+      "windowsM": 12.8,
+      "doorsM": 6.1,
+      "routingM": 1.5,
+      "subtotalM": 24,
+      "marginM": 4.8,
+      "neededLitM": 29
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "vCS30hLXn3mVOU6BztWOtQ",
+      "heading": 335.4,
+      "fov": 99
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Wit-groene geglazuurde baksteen, deur links met bovenlicht en trap (ca. 0,9 m). Beeld uit 2009. Schaal 35 px/m (index 34)."
+  },
+  {
+    "id": "26",
+    "numbers": [
+      "26"
+    ],
+    "side": "even",
+    "order": 67,
+    "chainageM": 70.8,
+    "facadeWidthM": 5.82,
+    "grbFacadeWidthM": 5.82,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.78,
+        "hM": 2.47
+      },
+      {
+        "type": "garage",
+        "wM": 2.37,
+        "hM": 2.37
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "deur"
+    ],
+    "buildingKind": "appartementsgebouw",
+    "estimate": {
+      "sillM": 1.7,
+      "windowsM": 0,
+      "doorsM": 10.6,
+      "routingM": 1,
+      "subtotalM": 13.3,
+      "marginM": 2.7,
+      "neededLitM": 16
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": "50.9420075,4.0335819",
+    "streetview": {
+      "panoId": "vCS30hLXn3mVOU6BztWOtQ",
+      "heading": 155.4,
+      "fov": 111
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Grijs bepleisterd gebouw; gelijkvloers enkel inkomnis (deur + wit zijpaneel, maat = nisopening) en garagepoort, geen ramen. Beeld uit 2009; op 2025-beeld van 24 nog zelfde gevel. Schaal gecorrigeerd naar 42 px/m (index 57,4), klopt met GRB-breedte."
+  },
+  {
+    "id": "29",
+    "numbers": [
+      "29"
+    ],
+    "side": "odd",
+    "order": 68,
+    "chainageM": 73.5,
+    "facadeWidthM": 8.51,
+    "grbFacadeWidthM": 8.51,
+    "windows": [
+      {
+        "wM": 1.02,
+        "hM": 2.59,
+        "bottomM": 1.48
+      },
+      {
+        "wM": 1.2,
+        "hM": 2.59,
+        "bottomM": 1.48
+      },
+      {
+        "wM": 1.2,
+        "hM": 2.59,
+        "bottomM": 1.48
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 2.5,
+        "hM": 4.07
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 19,
+      "doorsM": 7.7,
+      "routingM": 2,
+      "subtotalM": 31.2,
+      "marginM": 6.2,
+      "neededLitM": 38
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2009-06",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "vCS30hLXn3mVOU6BztWOtQ",
+      "heading": 335.4,
+      "fov": 84
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte gevel; brede witte dubbele deur met zijlichten en bovenlicht in een omlijsting, 3 ramen rechts. Beeld uit 2009. Breedte bevestigd op beeld 31. Schaal 45 px/m (index 44,2)."
+  },
+  {
+    "id": "24",
+    "numbers": [
+      "24"
+    ],
+    "side": "even",
+    "order": 69,
+    "chainageM": 79.1,
+    "facadeWidthM": 11.11,
+    "grbFacadeWidthM": 11.11,
+    "windows": [
+      {
+        "wM": 1.15,
+        "hM": 2.4,
+        "bottomM": 1.5
+      },
+      {
+        "wM": 1.15,
+        "hM": 2.4,
+        "bottomM": 1.5
+      },
+      {
+        "wM": 1.15,
+        "hM": 2.4,
+        "bottomM": 1.5
+      },
+      {
+        "wM": 1.15,
+        "hM": 2.4,
+        "bottomM": 1.5
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.55,
+        "hM": 3.9
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "raam",
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 5,
+      "windowsM": 23.8,
+      "doorsM": 6.4,
+      "routingM": 2.5,
+      "subtotalM": 37.6,
+      "marginM": 7.5,
+      "neededLitM": 46
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "DPBy2h-HO-2esZNAfqB85g",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Wit herenhuis, zwarte dubbele deur met bovenlicht in het midden, 2 ramen links en 2 rechts, verhoogd gelijkvloers. Bestelwagen voor het rechtse raam. Schaal sterk gecorrigeerd naar 30,5 px/m (index 46,6): gevelvoet ligt 60 px boven de gele lijn, klopt met GRB-breedte 11,1 m."
+  },
+  {
+    "id": "27",
+    "numbers": [
+      "27"
+    ],
+    "side": "odd",
+    "order": 70,
+    "chainageM": 81.2,
+    "facadeWidthM": 7.27,
+    "grbFacadeWidthM": 7.27,
+    "windows": [
+      {
+        "wM": 1.21,
+        "hM": 2.52,
+        "bottomM": 1.16
+      },
+      {
+        "wM": 1.21,
+        "hM": 2.52,
+        "bottomM": 1.16
+      }
+    ],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 1.97,
+        "hM": 3.74
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.9,
+      "windowsM": 12.5,
+      "doorsM": 7.1,
+      "routingM": 1.5,
+      "subtotalM": 24,
+      "marginM": 4.8,
+      "neededLitM": 29
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "DPBy2h-HO-2esZNAfqB85g",
+      "heading": 335.4,
+      "fov": 77
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Wit herenhuis met balkon, huisnummer 27 zichtbaar. Witte dubbele poort met bovenlicht links (hoort bij 27, ook zichtbaar op beeld 31), 2 ramen. Schaal gecorrigeerd naar 67 px/m (index 51,2) op basis van GRB-breedte en vuilnisbak."
+  },
+  {
+    "id": "25",
+    "numbers": [
+      "25"
+    ],
+    "side": "odd",
+    "order": 71,
+    "chainageM": 87.8,
+    "facadeWidthM": 6.27,
+    "grbFacadeWidthM": 6.27,
+    "windows": [
+      {
+        "wM": 1.18,
+        "hM": 2.74,
+        "bottomM": 1.47
+      },
+      {
+        "wM": 1.18,
+        "hM": 2.74,
+        "bottomM": 1.47
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.13,
+        "hM": 4.21
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.8,
+      "windowsM": 13.3,
+      "doorsM": 6.6,
+      "routingM": 1.5,
+      "subtotalM": 24.2,
+      "marginM": 4.8,
+      "neededLitM": 30
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "max4qxM7rqqGRiTs8AJ7cg",
+      "heading": 335.4,
+      "fov": 97
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte gevel; deur met smeedijzeren rooster en bovenlicht valt links buiten beeld 25, gemeten op beeld 27 (inkomnis met trap). Schaal gecorrigeerd: 48 px/m op beeld 25 (index 36,6), 67 px/m op beeld 27."
+  },
+  {
+    "id": "22",
+    "numbers": [
+      "22"
+    ],
+    "side": "even",
+    "order": 72,
+    "chainageM": 89.4,
+    "facadeWidthM": 10.06,
+    "grbFacadeWidthM": 10.06,
+    "windows": [
+      {
+        "wM": 1.04,
+        "hM": 2.39,
+        "bottomM": 1.56
+      },
+      {
+        "wM": 1.04,
+        "hM": 2.39,
+        "bottomM": 1.56
+      },
+      {
+        "wM": 1.04,
+        "hM": 2.39,
+        "bottomM": 1.56
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.3,
+        "hM": 3.95
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 5.6,
+      "windowsM": 17.5,
+      "doorsM": 6.1,
+      "routingM": 2,
+      "subtotalM": 31.2,
+      "marginM": 6.2,
+      "neededLitM": 38
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "max4qxM7rqqGRiTs8AJ7cg",
+      "heading": 155.4,
+      "fov": 117
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rechterdeel van een lang rood-baksteen ensemble met nr. 20; grens 20/22 niet zichtbaar, gelegd tussen 2e en 3e raam vanaf de witte deur van 20 (volgens gecorrigeerde GRB). Bruine deur + 3 ramen. Auto's voor de plint, maaiveld geschat. Schaal gecorrigeerd naar 32,5 px/m (index 48,3). Volgorde raam-deur-raam-raam volgens Lukas (2026-12-04)."
+  },
+  {
+    "id": "23",
+    "numbers": [
+      "23"
+    ],
+    "side": "odd",
+    "order": 73,
+    "chainageM": 93.7,
+    "facadeWidthM": 5.69,
+    "grbFacadeWidthM": 5.69,
+    "windows": [
+      {
+        "wM": 1.07,
+        "hM": 2.43,
+        "bottomM": 1.49
+      },
+      {
+        "wM": 1.07,
+        "hM": 2.43,
+        "bottomM": 1.49
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.93,
+        "hM": 3.92
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 11.9,
+      "doorsM": 5.8,
+      "routingM": 1.5,
+      "subtotalM": 21.8,
+      "marginM": 4.4,
+      "neededLitM": 27
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": "50.9421896,4.0338016",
+    "streetview": {
+      "panoId": "max4qxM7rqqGRiTs8AJ7cg",
+      "heading": 335.4,
+      "fov": 63
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rode baksteen; grijsblauwe deur met bovenlicht links (trap), 2 hoge ramen. Tweede raam deels buiten beeld 23, bevestigd op beeld 25. Schaal gecorrigeerd naar 92 px/m (index 67,2); breedte gemeten op beeld 25."
+  },
+  {
+    "id": "21",
+    "numbers": [
+      "21"
+    ],
+    "side": "odd",
+    "order": 74,
+    "chainageM": 100.7,
+    "facadeWidthM": 8.46,
+    "grbFacadeWidthM": 8.46,
+    "windows": [
+      {
+        "wM": 1.11,
+        "hM": 2.64,
+        "bottomM": 1.44
+      },
+      {
+        "wM": 1.11,
+        "hM": 2.64,
+        "bottomM": 1.44
+      },
+      {
+        "wM": 1.11,
+        "hM": 2.64,
+        "bottomM": 1.44
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.73,
+        "hM": 4.08
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.4,
+      "windowsM": 19.2,
+      "doorsM": 7,
+      "routingM": 2,
+      "subtotalM": 31.6,
+      "marginM": 6.3,
+      "neededLitM": 38
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "POpqkO3TaWHgTpr26YYKDw",
+      "heading": 335.4,
+      "fov": 85
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijsgroene baksteen; lichtgroene dubbele deur met bovenlicht (nummer 21 op bovenlicht) links, 3 ramen. Gemeten op beeld 19 waar de hele gevel in beeld staat. Schaal gecorrigeerd naar 50 px/m op beeld 19 (index 37,4), klopt met GRB 8,5 m."
+  },
+  {
+    "id": "20",
+    "numbers": [
+      "20"
+    ],
+    "side": "even",
+    "order": 75,
+    "chainageM": 100.8,
+    "facadeWidthM": 13.07,
+    "grbFacadeWidthM": 13.07,
+    "windows": [
+      {
+        "wM": 1.05,
+        "hM": 2.51,
+        "bottomM": 1.41
+      },
+      {
+        "wM": 1.05,
+        "hM": 2.51,
+        "bottomM": 1.41
+      },
+      {
+        "wM": 1.05,
+        "hM": 2.51,
+        "bottomM": 1.41
+      }
+    ],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 2.4,
+        "hM": 4.18
+      },
+      {
+        "type": "deur",
+        "wM": 1.36,
+        "hM": 3.92
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam",
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 6.2,
+      "windowsM": 18.2,
+      "doorsM": 14.3,
+      "routingM": 2.5,
+      "subtotalM": 41.2,
+      "marginM": 8.2,
+      "neededLitM": 50
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "POpqkO3TaWHgTpr26YYKDw",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Linkerdeel van lang rood-baksteen ensemble: gewelfde doorrit/poort, 2 ramen, witte deur met trap, 1 raam (achter boom). Grens met 22 niet zichtbaar. Boom en fietsen voor de gevel. Schaal gecorrigeerd naar 29,5 px/m (index 44,4), klopt met GRB 13 m."
+  },
+  {
+    "id": "19",
+    "numbers": [
+      "19"
+    ],
+    "side": "odd",
+    "order": 76,
+    "chainageM": 107.5,
+    "facadeWidthM": 5.6,
+    "grbFacadeWidthM": 5.6,
+    "windows": [
+      {
+        "wM": 1.05,
+        "hM": 2.7,
+        "bottomM": 1.5
+      },
+      {
+        "wM": 1.05,
+        "hM": 2.7,
+        "bottomM": 1.5
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.9,
+        "hM": 4.2
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.6,
+      "windowsM": 12.9,
+      "doorsM": 6.3,
+      "routingM": 1.5,
+      "subtotalM": 23.3,
+      "marginM": 4.7,
+      "neededLitM": 28
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "POpqkO3TaWHgTpr26YYKDw",
+      "heading": 335.4,
+      "fov": 96
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Wit huis: deur met bovenlicht + 2 ramen, bevestigd op het beeld gericht op het adres (2026-12-04). Het grijze huis met 3 ramen en groene dubbele deur links ervan is nr. 21."
+  },
+  {
+    "id": "16",
+    "numbers": [
+      "16"
+    ],
+    "side": "even",
+    "order": 77,
+    "chainageM": 109.6,
+    "facadeWidthM": 4.87,
+    "grbFacadeWidthM": 4.87,
+    "windows": [
+      {
+        "wM": 1.22,
+        "hM": 1.76,
+        "bottomM": 1.22
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.81,
+        "hM": 2.98
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.8,
+      "windowsM": 4.7,
+      "doorsM": 4.3,
+      "routingM": 1,
+      "subtotalM": 12.9,
+      "marginM": 2.6,
+      "neededLitM": 16
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "0gX6OWUl2p7GewLkWzE3vw",
+      "heading": 155.4,
+      "fov": 84
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Smal rood-baksteen huis: witte deur met boogvormig bovenlicht in stenen omlijsting, 1 raam. Rechts ernaast de doorrit van nr. 20 (geen nr. 18). Auto voor de plint, maaiveld geschat. Schaal gecorrigeerd naar 55 px/m (index 83,5): geparkeerde auto staat dichter dan de opgegeven gevelafstand."
+  },
+  {
+    "id": "17",
+    "numbers": [
+      "17"
+    ],
+    "side": "odd",
+    "order": 78,
+    "chainageM": 113.2,
+    "facadeWidthM": 6.01,
+    "grbFacadeWidthM": 6.01,
+    "windows": [
+      {
+        "wM": 1.25,
+        "hM": 2.7,
+        "bottomM": 1.55
+      },
+      {
+        "wM": 1.25,
+        "hM": 2.7,
+        "bottomM": 1.55
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.1,
+        "hM": 4.25
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.4,
+      "windowsM": 13.3,
+      "doorsM": 6.5,
+      "routingM": 1.5,
+      "subtotalM": 23.7,
+      "marginM": 4.7,
+      "neededLitM": 29
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "0gX6OWUl2p7GewLkWzE3vw",
+      "heading": 335.4,
+      "fov": 62
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Witte gevel; donkere deur met bovenlicht in grijze omlijsting links (trap), 2 ramen (tweede deels buiten beeld). Breedte = GRB, rechterrand niet in beeld. Schaal gecorrigeerd naar 95 px/m (index 70)."
+  },
+  {
+    "id": "14",
+    "numbers": [
+      "14"
+    ],
+    "side": "even",
+    "order": 79,
+    "chainageM": 117.2,
+    "facadeWidthM": 10.62,
+    "grbFacadeWidthM": 10.62,
+    "windows": [
+      {
+        "wM": 1.1,
+        "hM": 2.73,
+        "bottomM": 1.63
+      },
+      {
+        "wM": 1.1,
+        "hM": 2.73,
+        "bottomM": 1.63
+      },
+      {
+        "wM": 1.1,
+        "hM": 2.73,
+        "bottomM": 1.63
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.16,
+        "hM": 4.36
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 6.2,
+      "windowsM": 19.7,
+      "doorsM": 6.6,
+      "routingM": 2,
+      "subtotalM": 34.5,
+      "marginM": 6.9,
+      "neededLitM": 42
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "0gX6OWUl2p7GewLkWzE3vw",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rood-baksteen herenhuis met puntgevel: 1 raam, rondboogdeur in stenen omlijsting met oculus erboven, 2 ramen. Gemeten op beeld 14-2 (bevestigd op 14). Schaal gecorrigeerd naar 28 px/m (index 42,4), klopt met GRB en vuilnisbak."
+  },
+  {
+    "id": "15",
+    "numbers": [
+      "15"
+    ],
+    "side": "odd",
+    "order": 80,
+    "chainageM": 119.1,
+    "facadeWidthM": 6,
+    "grbFacadeWidthM": 6,
+    "windows": [
+      {
+        "wM": 1.1,
+        "hM": 1.7,
+        "bottomM": 1.65
+      },
+      {
+        "wM": 1.1,
+        "hM": 1.7,
+        "bottomM": 1.65
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1,
+        "hM": 3.35
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.8,
+      "windowsM": 9,
+      "doorsM": 4.4,
+      "routingM": 1.5,
+      "subtotalM": 17.7,
+      "marginM": 3.5,
+      "neededLitM": 22
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "nnci4v3hY1_Ga8ie49P7rQ",
+      "heading": 335.4,
+      "fov": 87
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rode baksteen met 2 ramen onder klimplant; witte deur in witte inkomtravee links, valt deels buiten beeld (maten geschat). Breedte = GRB 6,0 m (rode deel 4,7 m + inkomtravee). Schaal gecorrigeerd naar 61-68 px/m (index 44,9)."
+  },
+  {
+    "id": "13",
+    "numbers": [
+      "13"
+    ],
+    "side": "odd",
+    "order": 81,
+    "chainageM": 125,
+    "facadeWidthM": 6.01,
+    "grbFacadeWidthM": 6.01,
+    "windows": [
+      {
+        "wM": 0.95,
+        "hM": 1.7,
+        "bottomM": 1.65
+      },
+      {
+        "wM": 0.95,
+        "hM": 1.7,
+        "bottomM": 1.65
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1,
+        "hM": 3.35
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.1,
+      "windowsM": 8.7,
+      "doorsM": 4.4,
+      "routingM": 1.5,
+      "subtotalM": 17.7,
+      "marginM": 3.5,
+      "neededLitM": 22
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "nnci4v3hY1_Ga8ie49P7rQ",
+      "heading": 335.4,
+      "fov": 81
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Witte gevel met klimplant; donkere deur met bovenlicht links (trap), 1 raam goed zichtbaar, tweede raam enkel rand op beelden 13 en 15 (zelfde maat aangenomen). Breedte = GRB. Schaal gecorrigeerd naar 68 px/m (index 49,6)."
+  },
+  {
+    "id": "12",
+    "numbers": [
+      "12"
+    ],
+    "side": "even",
+    "order": 82,
+    "chainageM": 125.1,
+    "facadeWidthM": 5.54,
+    "grbFacadeWidthM": 5.54,
+    "windows": [
+      {
+        "wM": 1.39,
+        "hM": 2.13,
+        "bottomM": 1.24
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.19,
+        "hM": 3.37
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3,
+      "windowsM": 5.6,
+      "doorsM": 5.4,
+      "routingM": 1,
+      "subtotalM": 15.1,
+      "marginM": 3,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "jFQI3yfwivIS2h2wbTnvbA",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Rode baksteen; 1 breed raam en een deur met versierde omlijsting, deur grotendeels achter bestelwagen (maten geschat, zelfde type als nr. 14). Schaal gecorrigeerd naar 28,6 px/m (index 41,4)."
+  },
+  {
+    "id": "11",
+    "numbers": [
+      "11"
+    ],
+    "side": "odd",
+    "order": 83,
+    "chainageM": 131.9,
+    "facadeWidthM": 8.01,
+    "grbFacadeWidthM": 8.01,
+    "windows": [
+      {
+        "wM": 1.3,
+        "hM": 2.15,
+        "bottomM": 1.45
+      },
+      {
+        "wM": 1.3,
+        "hM": 2.15,
+        "bottomM": 1.45
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.4,
+        "hM": 3.6
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 4,
+      "windowsM": 11.2,
+      "doorsM": 5.7,
+      "routingM": 1.5,
+      "subtotalM": 22.4,
+      "marginM": 4.5,
+      "neededLitM": 27
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "jFQI3yfwivIS2h2wbTnvbA",
+      "heading": 335.4,
+      "fov": 68
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Grijswitte natuurstenen gevel; sierlijke smeedijzeren deur met bovenlicht links (trap), 2 ramen. Breedte = GRB, rechterrand net buiten beeld. Schaal gecorrigeerd naar 85 px/m (index 63,7)."
+  },
+  {
+    "id": "10",
+    "numbers": [
+      "10"
+    ],
+    "side": "even",
+    "order": 84,
+    "chainageM": 132.8,
+    "facadeWidthM": 10.11,
+    "grbFacadeWidthM": 10.11,
+    "windows": [
+      {
+        "wM": 1.05,
+        "hM": 2.6,
+        "bottomM": 1.3
+      },
+      {
+        "wM": 1.05,
+        "hM": 2.6,
+        "bottomM": 1.3
+      },
+      {
+        "wM": 1.05,
+        "hM": 2.6,
+        "bottomM": 1.3
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.95,
+        "hM": 3.9
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 5,
+      "windowsM": 18.8,
+      "doorsM": 7.2,
+      "routingM": 2,
+      "subtotalM": 32.9,
+      "marginM": 6.6,
+      "neededLitM": 40
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "jFQI3yfwivIS2h2wbTnvbA",
+      "heading": 155.4,
+      "fov": 120
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rode baksteen met dakkapellen; rode dubbele deur met rondboogbovenlicht links, 3 ramen. Gemeten op 10-2 en 12 (boom voor de gevel op 10/12). Schaal gecorrigeerd naar 28 px/m (index 40,4-41,5), klopt met GRB 10,1 m."
+  },
+  {
+    "id": "9",
+    "numbers": [
+      "9"
+    ],
+    "side": "odd",
+    "order": 85,
+    "chainageM": 139,
+    "facadeWidthM": 6.51,
+    "grbFacadeWidthM": 6.51,
+    "windows": [
+      {
+        "wM": 1.19,
+        "hM": 2.53,
+        "bottomM": 1.5
+      },
+      {
+        "wM": 1.19,
+        "hM": 2.53,
+        "bottomM": 1.5
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.98,
+        "hM": 4.03
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.2,
+      "windowsM": 12.5,
+      "doorsM": 6,
+      "routingM": 1.5,
+      "subtotalM": 23.2,
+      "marginM": 4.6,
+      "neededLitM": 28
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "BSg9W6u4TVquli1FHn1z5A",
+      "heading": 335.4,
+      "fov": 87
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rode baksteen; rode deur met bovenlicht links, 2 ramen, doorlopende stenen dorpel. Schaal gecorrigeerd naar 60,5 px/m (index 45,8), klopt met GRB en vuilnisbak."
+  },
+  {
+    "id": "8",
+    "numbers": [
+      "8"
+    ],
+    "side": "even",
+    "order": 86,
+    "chainageM": 140.7,
+    "facadeWidthM": 6.03,
+    "grbFacadeWidthM": 6.03,
+    "windows": [],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.44,
+        "hM": 2.68
+      },
+      {
+        "type": "garage",
+        "wM": 2.82,
+        "hM": 2.78
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "deur"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 1.8,
+      "windowsM": 0,
+      "doorsM": 12,
+      "routingM": 1,
+      "subtotalM": 14.8,
+      "marginM": 3,
+      "neededLitM": 18
+    },
+    "advice": [
+      {
+        "sku": "LS18",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "BSg9W6u4TVquli1FHn1z5A",
+      "heading": 155.8,
+      "fov": 95
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Modern grijs gebouw met balkons; gelijkvloers enkel houten voordeur met zijlicht en brede houten garagepoort, geen ramen. Schaal gecorrigeerd naar 43,5 px/m (index 64,2)."
+  },
+  {
+    "id": "7",
+    "numbers": [
+      "7"
+    ],
+    "side": "odd",
+    "order": 87,
+    "chainageM": 145,
+    "facadeWidthM": 5.67,
+    "grbFacadeWidthM": 5.67,
+    "windows": [
+      {
+        "wM": 1.79,
+        "hM": 2.98,
+        "bottomM": 0.9
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.9,
+        "hM": 3.88
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3,
+      "windowsM": 7.8,
+      "doorsM": 6.9,
+      "routingM": 1,
+      "subtotalM": 18.6,
+      "marginM": 3.7,
+      "neededLitM": 23
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "BSg9W6u4TVquli1FHn1z5A",
+      "heading": 335.4,
+      "fov": 85
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Beige natuurstenen gevel; deur met rondboogbovenlicht links, groot rondboograam rechts dat buiten beeld loopt (breedte geschat). Breedte = GRB. Schaal gecorrigeerd naar 59 px/m (index 46,9)."
+  },
+  {
+    "id": "6",
+    "numbers": [
+      "6"
+    ],
+    "side": "even",
+    "order": 88,
+    "chainageM": 146.6,
+    "facadeWidthM": 6.05,
+    "grbFacadeWidthM": 6.05,
+    "windows": [
+      {
+        "wM": 1.51,
+        "hM": 2.87,
+        "bottomM": 1.31
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.06,
+        "hM": 4.18
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 3.5,
+      "windowsM": 7.3,
+      "doorsM": 6.8,
+      "routingM": 1,
+      "subtotalM": 18.5,
+      "marginM": 3.7,
+      "neededLitM": 23
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "WpAUCbrQWsLMsfrPB0qwFw",
+      "heading": 155.8,
+      "fov": 110
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rechterhelft van dubbelhuis met nr. 4 (rode baksteen); deur met rondboogbovenlicht links, 1 breed raam. Schaal gecorrigeerd naar 35 px/m (index 47,7), klopt met GRB."
+  },
+  {
+    "id": "5",
+    "numbers": [
+      "5"
+    ],
+    "side": "odd",
+    "order": 89,
+    "chainageM": 150.4,
+    "facadeWidthM": 5.38,
+    "grbFacadeWidthM": 5.38,
+    "windows": [
+      {
+        "wM": 1.61,
+        "hM": 2.33,
+        "bottomM": 1.21
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 3.54
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 2.9,
+      "windowsM": 6.3,
+      "doorsM": 5.5,
+      "routingM": 1,
+      "subtotalM": 15.7,
+      "marginM": 3.1,
+      "neededLitM": 19
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "WpAUCbrQWsLMsfrPB0qwFw",
+      "heading": 335.8,
+      "fov": 68
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rode baksteen; grijze deur met bovenlicht links (trap), 1 groot segmentboograam. Schaal gecorrigeerd naar 79 px/m (index 64,7)."
+  },
+  {
+    "id": "4",
+    "numbers": [
+      "4"
+    ],
+    "side": "even",
+    "order": 90,
+    "chainageM": 152.6,
+    "facadeWidthM": 6.12,
+    "grbFacadeWidthM": 6.12,
+    "windows": [
+      {
+        "wM": 1.81,
+        "hM": 3.11,
+        "bottomM": 0.85
+      },
+      {
+        "wM": 1.71,
+        "hM": 3.11,
+        "bottomM": 0.85
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.15,
+        "hM": 3.96
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 1.5,
+      "windowsM": 16,
+      "doorsM": 7.4,
+      "routingM": 1.5,
+      "subtotalM": 26.3,
+      "marginM": 5.3,
+      "neededLitM": 32
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "WpAUCbrQWsLMsfrPB0qwFw",
+      "heading": 155.8,
+      "fov": 113
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Linkerhelft van dubbelhuis met nr. 6; bruine winkelpui (mogelijk voormalige winkel/kantoor) met 2 etalages, deur in het midden en een rij bovenlichten (meegerekend in de hoogte). Schaal gecorrigeerd naar 35 px/m (index 45,7)."
+  },
+  {
+    "id": "3",
+    "numbers": [
+      "3"
+    ],
+    "side": "odd",
+    "order": 91,
+    "chainageM": 156.7,
+    "facadeWidthM": 7.33,
+    "grbFacadeWidthM": 7.33,
+    "windows": [
+      {
+        "wM": 1.76,
+        "hM": 3.11,
+        "bottomM": 1.36
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.85,
+        "hM": 4.47
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "rijhuis",
+    "estimate": {
+      "sillM": 4.7,
+      "windowsM": 8,
+      "doorsM": 7.1,
+      "routingM": 1,
+      "subtotalM": 20.8,
+      "marginM": 4.2,
+      "neededLitM": 25
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "WpAUCbrQWsLMsfrPB0qwFw",
+      "heading": 335.8,
+      "fov": 103
+    },
+    "confidence": "high",
+    "needsCheck": false,
+    "notes": "Rode baksteen; witte deur met bovenlicht links, 1 breed raam rechts, klimplant ertussen. Te koop op beeld 2025. Breedte = GRB (bevestigd op beeld 3-2 uit 2019). Schaal gecorrigeerd naar 42 px/m (index 34,5)."
+  },
+  {
+    "id": "2",
+    "numbers": [
+      "2"
+    ],
+    "side": "even",
+    "order": 92,
+    "chainageM": 164.1,
+    "facadeWidthM": 16.74,
+    "grbFacadeWidthM": 16.74,
+    "windows": [
+      {
+        "wM": 2.39,
+        "hM": 1.99,
+        "bottomM": 0.55
+      },
+      {
+        "wM": 2.39,
+        "hM": 1.99,
+        "bottomM": 0.55
+      },
+      {
+        "wM": 2.39,
+        "hM": 1.99,
+        "bottomM": 0.55
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1,
+        "hM": 2.54
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "raam",
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 8.6,
+      "windowsM": 19.1,
+      "doorsM": 5,
+      "routingM": 2,
+      "subtotalM": 34.7,
+      "marginM": 6.9,
+      "neededLitM": 42
+    },
+    "advice": [
+      {
+        "sku": "LS54",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2019-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "DE7sEO0D911r19VHu0pgUQ",
+      "heading": 138.4,
+      "fov": 120
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Hoekgebouw (beige baksteen, jaren 80) met vastgoedkantoor: 3 erkertorens met elk een etalage op het gelijkvloers (eerste schuin op de hoek) en een smalle glazen deur rechts. Breedte = GRB incl. hoek. Beelden 2019 en 2025 geven verschillende etalagebreedtes (2,2-2,9 m), mogelijk extra winkeldeur in een etalage. Ter plaatse nameten."
+  },
+  {
+    "id": "1",
+    "numbers": [
+      "1"
+    ],
+    "side": "odd",
+    "order": 93,
+    "chainageM": 164.5,
+    "facadeWidthM": 8.61,
+    "grbFacadeWidthM": 8.61,
+    "windows": [
+      {
+        "wM": 2.9,
+        "hM": 2.3,
+        "bottomM": 0.5
+      },
+      {
+        "wM": 2.2,
+        "hM": 2.3,
+        "bottomM": 0.45
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 0.8,
+        "hM": 2.8
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "raam",
+      "raam",
+      "deur"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 2.7,
+      "windowsM": 14.3,
+      "doorsM": 5.5,
+      "routingM": 1.5,
+      "subtotalM": 24,
+      "marginM": 4.8,
+      "neededLitM": 29
+    },
+    "advice": [
+      {
+        "sku": "LS36",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2019-05",
+    "photoLocation": "50.9424591,4.0347116",
+    "streetview": {
+      "panoId": "DE7sEO0D911r19VHu0pgUQ",
+      "heading": 335.8,
+      "fov": 81
+    },
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "Winkelpui over het hele gelijkvloers: etalage links, verzonken inkom met tweede etalage en glazen deur, opaak paneel rechts. Gemeten op beeld 2019 (IMMO LINEA); op beeld 1A (2025) staat de winkel leeg met dezelfde indeling. Lichtlijn langs de luifelband. Breedte = GRB. Schaal geschat 60 px/m (index 52)."
+  },
+  {
+    "id": "1A",
+    "numbers": [
+      "1A"
+    ],
+    "side": "odd",
+    "order": 94,
+    "chainageM": 172.7,
+    "facadeWidthM": 7.71,
+    "grbFacadeWidthM": 7.71,
+    "windows": [
+      {
+        "wM": 4.67,
+        "hM": 2.23,
+        "bottomM": 0.2
+      }
+    ],
+    "doors": [
+      {
+        "type": "deur",
+        "wM": 1.57,
+        "hM": 2.43
+      }
+    ],
+    "sillLine": true,
+    "layout": [
+      "deur",
+      "raam"
+    ],
+    "buildingKind": "winkel",
+    "estimate": {
+      "sillM": 1.5,
+      "windowsM": 9.1,
+      "doorsM": 6,
+      "routingM": 1,
+      "subtotalM": 17.6,
+      "marginM": 3.5,
+      "neededLitM": 22
+    },
+    "advice": [
+      {
+        "sku": "LS24",
+        "qty": 1
+      },
+      {
+        "sku": "EXT5",
+        "qty": 1
+      }
+    ],
+    "source": "streetview",
+    "streetviewDate": "2025-05",
+    "photoLocation": null,
+    "streetview": {
+      "panoId": "iL1SwSKyJl-QTMqJk03bTQ",
+      "heading": 318.4,
+      "fov": 99
+    },
+    "confidence": "low",
+    "needsCheck": true,
+    "notes": "Smal lichtgrijs gebouwtje met bruine deur (met zijlicht) plus modern gebouw met kapperszaak (SAM BARBER) met grote etalage tot bijna op de grond. Niet zeker dat beide bij 1A horen (GRB 7,7 m); etalage loopt buiten beeld, breedte geschat. Schaal ca. 47,6 px/m (index 41,8)."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "34",
+    "visibleFacadeWidthM": 10.4,
+    "windows": [
+      {
+        "wM": 1.2,
+        "hM": 2.8,
+        "bottomM": 0.8
+      },
+      {
+        "wM": 1.2,
+        "hM": 2.8,
+        "bottomM": 0.8
+      },
+      {
+        "wM": 1.2,
+        "hM": 2.8,
+        "bottomM": 0.8
+      }
+    ],
+    "doors": [
+      {
+        "type": "poort",
+        "wM": 1.9,
+        "hM": 3.4
+      }
+    ],
+    "sillLine": true,
+    "buildingKind": "rijhuis",
+    "confidence": "medium",
+    "needsCheck": false,
+    "notes": "3 ramen: 2 op de foto van de buren (2026), het derde op het schuine Street View-beeld rechts (2009). Poort met bovenlicht. Breedte uit GRB.",
+    "layout": "deur raam raam raam"
+  }
+]
