@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ORDERED_ELSEWHERE } from '@/config/orderedElsewhere';
 import { ALL_PRODUCTS } from '@/config/products';
 import { deleteOrder, setPaid } from '@/lib/actions';
 import { type FacadeReport, type Order, db } from '@/lib/db';
@@ -79,6 +80,11 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
             </tr>
           </tbody>
         </table>
+        {ORDERED_ELSEWHERE.length > 0 ? (
+          <p className="muted" style={{ marginTop: 8 }}>
+            Zelf besteld (niet in deze bestelling): nr {ORDERED_ELSEWHERE.join(', ')}.
+          </p>
+        ) : null}
         <p className="muted" style={{ marginTop: 8 }}>
           <a href={`/beheer/csv?key=${encodeURIComponent(key)}`}>Download alle bestellingen als CSV</a>
         </p>

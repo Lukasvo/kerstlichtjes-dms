@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { MARGIN } from '@/config/estimate';
 import { houseByNumber } from '@/config/houses';
+import { isOrderedElsewhere } from '@/config/orderedElsewhere';
 import { isOrderingOpen } from '@/config/settings';
 import { FacadeDrawing } from '@/components/FacadeDrawing';
 import { MyOrderLink } from '@/components/MyOrderLink';
@@ -84,7 +85,9 @@ export default async function HousePage({ params }: { params: Promise<{ nr: stri
 
         <section className="card">
           <h2>Bestellen</h2>
-          {isOrdered ? (
+          {isOrderedElsewhere(house.id) ? (
+            <p>Deze buren hebben hun lichtjes zelf al besteld en doen mee in de ketting. Hier hoeft niets meer besteld te worden.</p>
+          ) : isOrdered ? (
             <>
               <p>Voor dit huis is al besteld. Wil je de bestelling aanpassen? Gebruik de link uit je bevestiging.</p>
               <MyOrderLink houseId={house.id} />

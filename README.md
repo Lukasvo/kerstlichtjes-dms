@@ -77,6 +77,10 @@ Zeg zo precies mogelijk wat je wilt. Noem het huisnummer en wat je ziet. Hierond
 
 > De gevel van nummer 40 is 6,2 m breed, niet wat er nu staat.
 
+**Een huis heeft zelf al lichtjes gekocht** (licht dan op in de straat, zonder bestelling):
+
+> Nummer 12 heeft zijn lichtjes zelf al besteld. Duid dat aan.
+
 **Prijzen of producten:**
 
 > De prijs van de streng van 36 meter is nu € 22,95. Pas dat aan.
@@ -128,6 +132,7 @@ Je hoeft dit niet te kennen. Claude Code zoekt het zelf. Maar als je wilt weten 
 | `config/products.ts` | De producten van 123led met prijzen en links |
 | `config/estimate.ts` | De regels: hoeveel meter lichtjes een gevel nodig heeft, en welke strengen je dan koopt |
 | `config/settings.ts` | Titel en betaalmededeling. De gegevens van de organisator staan niet hier (zie hieronder). |
+| `config/orderedElsewhere.ts` | Huizen die hun lichtjes zelf, buiten de site, besteld hebben |
 | `data/photo-targets.json` | Voor welke huizen de Street View-foto anders gericht wordt (als Google het verkeerde huis toont) |
 | `app/` | De pagina's: startpagina, huispagina, bevestiging, beheer |
 | `components/` | Onderdelen van de pagina's: de straat, de gevelschets, het bestelformulier |

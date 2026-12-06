@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { HOUSES } from '@/config/houses';
+import { ORDERED_ELSEWHERE, orderedElsewhereMetres } from '@/config/orderedElsewhere';
 import { SETTINGS, isOrderingOpen } from '@/config/settings';
 import { Street } from '@/components/Street';
 import { db } from '@/lib/db';
@@ -9,8 +10,8 @@ export const dynamic = 'force-dynamic';
 
 export default async function HomePage({ searchParams }: { searchParams: Promise<{ geannuleerd?: string }> }) {
   const [orders, params] = await Promise.all([db.publicOrders(), searchParams]);
-  const litHouseIds = new Set(orders.map((o) => o.house_id));
-  const metres = orders.reduce((s, o) => s + litMetres(o.items), 0);
+  const litHouseIds = new Set([...orders.map((o) => o.house_id), ...ORDERED_ELSEWHERE]);
+  const metres = orders.reduce((s, o) => s + litMetres(o.items), 0) + orderedElsewhereMetres();
   const odd = HOUSES.filter((h) => h.side === 'odd');
   const even = HOUSES.filter((h) => h.side === 'even');
 
@@ -37,7 +38,7 @@ export default async function HomePage({ searchParams }: { searchParams: Promise
           <strong>{litHouseIds.size}</strong> huizen doen mee
         </div>
         <div className="stat">
-          <strong>{metres} m</strong> lichtjes besteld
+          <strong>{metres} m</strong> lichtjes in de straat
         </div>
         <div className="stat">
           <strong>{HOUSES.length}</strong> gevels in de straat

@@ -42,6 +42,8 @@ Let op bij het herschalen: zonder `facadeWidthOverrideM` worden alle maten van e
 - een gewone deur is even hoog als het hoogste raam (`scripts/build-houses.ts`);
 - 20 % marge.
 
+**Huis heeft zelf al besteld** (buiten de site): voeg de id toe aan `config/orderedElsewhere.ts`. Het huis licht dan op in de straat, toont geen bestelformulier en telt niet mee in de grote bestelling.
+
 **Producten en prijzen:** `config/products.ts`. **Teksten:** `app/` en `components/`.
 
 **Foto toont het verkeerde huis:** zet een verschuiving in meter langs de gevel in `data/photo-targets.json`. `node scripts/photo-candidates.ts <id>` haalt kandidaten op, maar heeft `GOOGLE_MAPS_API_KEY` nodig. Zonder die sleutel kun je dit niet testen; zeg dat dan.

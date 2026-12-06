@@ -4,6 +4,7 @@ import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { z } from 'zod';
 import { houseByNumber } from '@/config/houses';
+import { isOrderedElsewhere } from '@/config/orderedElsewhere';
 import { isOrderingOpen } from '@/config/settings';
 import { db, isDbConfigured, isUuid } from '@/lib/db';
 import { normaliseItems, totalCents } from '@/lib/pricing';
@@ -47,6 +48,7 @@ export async function createOrder(_: FormState, formData: FormData): Promise<For
   if (!parsed.success) return { error: parsed.error.issues[0]?.message ?? 'Controleer het formulier' };
   const house = houseByNumber(parsed.data.houseNumber);
   if (!house) return { error: 'Onbekend huisnummer' };
+  if (isOrderedElsewhere(house.id)) return { error: 'Voor dit huis zijn de lichtjes al zelf besteld.' };
   const items = normaliseItems(parsed.data.items);
   if (items.length === 0) return { error: 'Kies minstens één product' };
   const token = await createOrGetToken(house.id, parsed.data, items);
