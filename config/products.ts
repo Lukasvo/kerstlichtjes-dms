@@ -1,4 +1,5 @@
-// 123led products used for the group order. Prices incl. 21% VAT, checked on 2026-12-04.
+// 123led products used for the group order. Prices incl. 21% VAT, checked on 2026-12-04
+// (extension leads on 2026-12-07).
 // Light strings are NOT connectable: every string has its own adapter and needs its own socket.
 
 export interface LightString {
@@ -57,19 +58,22 @@ export const LIGHT_STRINGS: LightString[] = [
   },
 ];
 
-/** Default: with the 3 m lead cable of the string this reaches a socket in almost every house. */
+/**
+ * Low-voltage (31 V) extension lead between the adapter and the light string, so the adapter
+ * can sit further away (e.g. inside, at a socket). Same screw connector as the adapter.
+ */
 export const EXTENSION_CORD: Accessory = {
   sku: 'EXT5',
-  name: 'Verlengkabel buiten 5 m (Brennenstuhl, IP44)',
-  priceCents: 1495,
-  url: 'https://www.123led.nl/Brennenstuhl-Verlengsnoer-voor-buiten-5-meter-3x-1-5-mm-Zwart-Brennenstuhl-i4119.html',
+  name: 'Verlengsnoer adapter-lichtjes 5 m (31 V)',
+  priceCents: 395,
+  url: 'https://www.123led.nl/123led-Verlengkabel-voor-koppelbare-kerstverlichting-5-meter-31V-i7759.html',
 };
 
 export const EXTENSION_CORD_LONG: Accessory = {
   sku: 'EXT10',
-  name: 'Verlengkabel buiten 10 m (Brennenstuhl, IP44)',
-  priceCents: 2495,
-  url: 'https://www.123led.nl/Brennenstuhl-Verlengsnoer-voor-buiten-10-meter-3x-1-5-mm-Zwart-Brennenstuhl-i4120.html',
+  name: 'Verlengsnoer adapter-lichtjes 10 m (31 V)',
+  priceCents: 595,
+  url: 'https://www.123led.nl/123led-Verlengkabel-voor-koppelbare-kerstverlichting-10-meter-31V-i7919.html',
 };
 
 export const ACCESSORIES: Accessory[] = [EXTENSION_CORD, EXTENSION_CORD_LONG];

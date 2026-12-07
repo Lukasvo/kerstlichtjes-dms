@@ -82,7 +82,7 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
         </table>
         {ORDERED_ELSEWHERE.length > 0 ? (
           <p className="muted" style={{ marginTop: 8 }}>
-            Zelf besteld (niet in deze bestelling): nr {ORDERED_ELSEWHERE.join(', ')}.
+            Hebben (ook) zelf lichtjes gekocht, buiten deze bestelling: nr {ORDERED_ELSEWHERE.join(', ')}.
           </p>
         ) : null}
         <p className="muted" style={{ marginTop: 8 }}>

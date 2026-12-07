@@ -78,8 +78,8 @@ export default async function HousePage({ params }: { params: Promise<{ nr: stri
             </tbody>
           </table>
           <p className="muted" style={{ marginTop: 12 }}>
-            De strengen zijn niet koppelbaar: elke streng heeft een eigen stekker. Er zit 3 m aanloopsnoer aan; met de verlengkabel geraak je aan
-            een stopcontact binnen of buiten.
+            De strengen zijn niet koppelbaar: elke streng heeft een eigen adapter met stekker. Er zit 3 m aanloopsnoer aan; met het verlengsnoer
+            (tussen adapter en lichtjes) kan de adapter verder weg, bv. binnen aan een stopcontact.
           </p>
         </section>
 
